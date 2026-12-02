@@ -8,7 +8,7 @@ Ord- og sætningslister, som Woggle bruger til at flagge beskeder i ScoutLink-ch
 - Filerne hedder `<category>-<lang>.txt`. Kategorier: `swear`, `slur`, `sexual`, `dating`, `grooming`, `personal`. Sprog: `no`, `da`, `sv`, `en`.
 - Listerne holdes sorteret og uden dubletter af en GitHub Action ved push til `main`.
 - Woggle læser også `<config dir>/flags/<samme filnavn>` på din egen maskine og lægger de indgange oven på de delte lister.
-- `allow.txt` indeholder uskyldige ord, der indeholder en listet delstreng (for eksempel `scunthorpe`, `assist`, `grass`). Ord her bliver aldrig flaggede.
+- `allow.txt` indeholder uskyldige ord, der indeholder en listet delstreng (for eksempel `scunthorpe`, `assist`, `grass`). Ord her bliver aldrig flaggede. En `flags/allow.txt` i din egen konfigurationsmappe lægges til den indbyggede liste (fra v1.2.0; ældre versioner erstattede den).
   En linje med flere ord er en tilladt sætning: et flag, der ligger helt inde i den, bliver droppet, mens samme ord andre steder stadig bliver flaggede. Alle lister gælder for alle beskeder, og sådan holdes ord, der er uskyldige på et andet sprog, rene, for eksempel `fan of` (engelsk) eller `klockan sex` (svensk «klokken seks»).
 
 Indgange kan slutte med ` # betydning`, en kort engelsk forklaring til moderatorerne.
