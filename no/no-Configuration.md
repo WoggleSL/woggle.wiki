@@ -10,13 +10,13 @@ Woggle bruker en TOML-fil som heter `config.toml` til konfigurasjon. Spesifikasj
 En standardfil opprettes i [konfigurasjonsmappen](#mappe) første gang du starter Woggle.
 
 > [!TIP]
-> De fleste endringer i konfigurasjonen kan tas i bruk ved å laste inn konfigurasjonsfilen på nytt fra sidefeltmenyen, med en [hurtigtast](Keyboard) (engelsk), eller fra kommandolinjen
+> De fleste endringer i konfigurasjonen kan tas i bruk ved å laste inn konfigurasjonsfilen på nytt fra sidefeltmenyen, med en [hurtigtast](no-Keyboard), eller fra kommandolinjen
 
 Se disse guidene for eksempler på konfigurasjon (alle på engelsk):
-- [Example Server Configurations](Example-Server-Configurations) (engelsk)
-- [Multiple Servers](Multiple-Servers) (engelsk)
-- [Connect with soju](Connect-with-soju) (engelsk)
-- [Connect with ZNC](Connect-with-ZNC) (engelsk)
+- [Example Server Configurations](no-Example-Server-Configurations)
+- [Multiple Servers](no-Multiple-Servers)
+- [Connect with soju](no-Connect-with-soju)
+- [Connect with ZNC](no-Connect-with-ZNC)
 
 ## Mappe
 
@@ -28,4 +28,4 @@ Hvor konfigurasjonsmappen ligger, avhenger av systemet ditt:
 
 > [!TIP]
 > For Flatpak-brukere som vil bruke `$HOME`-stiene til konfigurasjon, se
-> [Flatpak tips](Flatpak-Tips#configuration-in-home-paths) (engelsk).
+> [Flatpak tips](no-Flatpak-Tips#configuration-in-home-paths).
