@@ -27,7 +27,7 @@ Default directory to save files in. If not set, user will see a file dialog. [^1
 # Default: not set
 
 [file_transfer]
-save_directory = "/Users/halloy/Downloads"
+save_directory = "/Users/woggle/Downloads"
 ```
 
 > [!TIP]
@@ -191,4 +191,4 @@ bind_port_last = 5000
 
 [^1]: Windows path strings should usually be specified as literal strings (e.g. `'C:\Users\Default\'`), otherwise directory separators will need to be escaped (e.g. `"C:\\Users\\Default\\"`).
 
-[^2]: Relative paths are prefixed with the config directory (i.e. if you have your config.toml in `/home/me/.config/halloy/config.toml`, path `.passwd/libera` will be converted to `/home/me/.config/halloy/.passwd/libera`).
+[^2]: Relative paths are prefixed with the config directory (i.e. if you have your config.toml in `/home/me/.config/woggle/config.toml`, path `.passwd/libera` will be converted to `/home/me/.config/woggle/.passwd/libera`).

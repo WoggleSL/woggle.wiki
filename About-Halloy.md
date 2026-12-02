@@ -1,6 +1,6 @@
 # Halloy and Woggle
 
-Woggle is based on Halloy 2026.10, the IRC client by the Halloy contributors. The project is at https://github.com/squidowl/halloy.
+Woggle is based on Halloy 2026.10, the IRC client by the Halloy contributors. The project is at https://github.com/squidowl/woggle.
 
 ## What was kept
 
@@ -24,4 +24,4 @@ Woggle is not an official Halloy release. It is a separate client with its own b
 
 ## Support Halloy
 
-If you like the client Woggle is built on, please support its maintainers: see the Halloy project at https://github.com/squidowl/halloy and its sponsor link there.
+If you like the client Woggle is built on, please support its maintainers: see the Halloy project at https://github.com/squidowl/woggle and its sponsor link there.

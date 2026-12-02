@@ -3,7 +3,7 @@
 Denne side er en oversættelse. Hjælp med at forbedre den: [rediger på GitHub](https://github.com/WoggleSL/woggle/wiki/da-Configuration)
 
 > [!NOTE]
-> Woggle bruger Halloys konfigurationsformat, så referencesiderne for konfiguration her på wikien kommer fra Halloy og gælder stadig. Stierne er uændrede: Woggle læser `config.toml` fra de samme `halloy`-mapper, som står herunder.
+> Woggle bruger Halloys konfigurationsformat, så referencesiderne for konfiguration her på wikien kommer fra Halloy og gælder stadig. Fra v1.2.0 har Woggle sine egne `woggle`-mapper, som står herunder. Ved første opstart kopieres det, der mangler, fra de gamle `halloy`-mapper, én gang, og derefter rører Woggle dem ikke. v1.1.0 og ældre bruger `halloy`-mapperne.
 
 Woggle bruger en TOML-fil, der hedder `config.toml`, til konfiguration. Specifikationen for filformatet ([TOML](https://toml.io/)) findes på [https://toml.io/](https://toml.io/).
 
@@ -22,9 +22,9 @@ Se disse guides for eksempler på konfiguration (alle på engelsk):
 
 Hvor konfigurationsmappen ligger, afhænger af dit system:
 
-* Windows: `%AppData%\halloy`
-* macOS: `~/Library/Application Support/halloy` eller `$HOME/.config/halloy`
-* Linux: `$XDG_CONFIG_HOME/halloy`, `$HOME/.config/halloy` eller `$HOME/.var/app/io.github.WoggleSL.Woggle/config/halloy` (Flatpak)
+* Windows: `%AppData%\woggle`
+* macOS: `~/Library/Application Support/woggle` eller `$HOME/.config/woggle`
+* Linux: `$XDG_CONFIG_HOME/woggle`, `$HOME/.config/woggle` eller `$HOME/.var/app/io.github.WoggleSL.Woggle/config/woggle` (Flatpak)
 
 > [!TIP]
 > Hvis du bruger Flatpak og vil bruge `$HOME`-stierne til konfiguration, se

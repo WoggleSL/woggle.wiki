@@ -21,9 +21,9 @@ pane_level = "info"
 
 Log files are named based on the Woggle launch time, with the [strftime](https://pubs.opengroup.org/onlinepubs/007908799/xsh/strftime.html) format `halloy.%Y-%m-%d-%H-%M-%S.log`.  They can be found in the log file directory:
 
-* Windows: `%AppData%\Roaming\halloy\logs\`
-* macOS: `~/Library/Application Support/halloy/logs` or `$HOME/.local/share/halloy/logs`
-* Linux: `$XDG_DATA_HOME/halloy/logs`, `$HOME/.local/share/halloy/logs`, or `$HOME/.var/app/io.github.WoggleSL.Woggle/data/halloy/logs` (Flatpak)
+* Windows: `%AppData%\Roaming\woggle\logs\`
+* macOS: `~/Library/Application Support/woggle/logs` or `$HOME/.local/share/woggle/logs`
+* Linux: `$XDG_DATA_HOME/woggle/logs`, `$HOME/.local/share/woggle/logs`, or `$HOME/.var/app/io.github.WoggleSL.Woggle/data/woggle/logs` (Flatpak)
 
 ## `file_level`
 

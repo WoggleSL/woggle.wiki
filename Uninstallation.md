@@ -7,16 +7,16 @@
 
 ## Remove data
 
-Woggle shares Halloy's directories. If you also use Halloy, only delete the files that belong to Woggle.
+From v1.2.0 Woggle keeps everything in its own `woggle` folders, so deleting them doesn't touch Halloy. v1.1.0 and older shared the `halloy` folders with Halloy: if you also use Halloy, only delete the files that belong to Woggle there.
 
 ### History, logs and other state data
 
-* Windows: `%AppData%\Roaming\halloy`
-* Linux: `$XDG_DATA_HOME/halloy` or `$HOME/.local/share/halloy`
+* Windows: `%AppData%\Roaming\woggle`
+* Linux: `$XDG_DATA_HOME/woggle` or `$HOME/.local/share/woggle`
 
 ### Configuration and themes
 
 Configuration (including your flag list additions in `flags/`), sounds and themes:
 
-* Windows: `%AppData%\halloy`
-* Linux: `$XDG_CONFIG_HOME/halloy` or `$HOME/.config/halloy`
+* Windows: `%AppData%\woggle`
+* Linux: `$XDG_CONFIG_HOME/woggle` or `$HOME/.config/woggle`

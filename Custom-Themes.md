@@ -130,7 +130,7 @@ default = <text style>
 More information on formatting colors is available in the [text formatting guide](Text-Formatting).
 
 > [!NOTE]
-> The default Ferra theme toml file can be viewed [on GitHub](https://github.com/squidowl/halloy/blob/main/assets/themes/ferra.toml).
+> The default Ferra theme toml file can be viewed [on GitHub](https://github.com/squidowl/woggle/blob/main/assets/themes/ferra.toml).
 
 ## Base16
 

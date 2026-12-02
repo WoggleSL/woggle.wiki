@@ -61,19 +61,19 @@ folders.
 
 ```sh
 # rename your existing Flatpak config & data
-mv ~/.var/app/io.github.WoggleSL.Woggle/cache/halloy ~/.var/app/io.github.WoggleSL.Woggle/cache/halloy.bak
-mv ~/.var/app/io.github.WoggleSL.Woggle/config/halloy ~/.var/app/io.github.WoggleSL.Woggle/config/halloy.bak
-mv ~/.var/app/io.github.WoggleSL.Woggle/data/halloy ~/.var/app/io.github.WoggleSL.Woggle/data/halloy.bak
+mv ~/.var/app/io.github.WoggleSL.Woggle/cache/woggle ~/.var/app/io.github.WoggleSL.Woggle/cache/woggle.bak
+mv ~/.var/app/io.github.WoggleSL.Woggle/config/woggle ~/.var/app/io.github.WoggleSL.Woggle/config/woggle.bak
+mv ~/.var/app/io.github.WoggleSL.Woggle/data/woggle ~/.var/app/io.github.WoggleSL.Woggle/data/woggle.bak
 
 # renaming any existing data to prevent being overwritten
-mv ~/.cache/halloy ~/.cache/halloy.bak
-mv ~/.config/halloy ~/.config/halloy.bak
-mv ~/.local/share/halloy ~/.local/share/halloy.bak
+mv ~/.cache/woggle ~/.cache/woggle.bak
+mv ~/.config/woggle ~/.config/woggle.bak
+mv ~/.local/share/woggle ~/.local/share/woggle.bak
 
 # restore your data from the Flatpak to the $HOME paths
-cp -R ~/.var/app/io.github.WoggleSL.Woggle/cache/halloy.bak ~/.cache/halloy
-cp -R ~/.var/app/io.github.WoggleSL.Woggle/config/halloy.bak ~/.config/halloy
-cp -R ~/.var/app/io.github.WoggleSL.Woggle/data/halloy.bak ~/.local/share/halloy
+cp -R ~/.var/app/io.github.WoggleSL.Woggle/cache/woggle.bak ~/.cache/woggle
+cp -R ~/.var/app/io.github.WoggleSL.Woggle/config/woggle.bak ~/.config/woggle
+cp -R ~/.var/app/io.github.WoggleSL.Woggle/data/woggle.bak ~/.local/share/woggle
 ```
 
 ### Sharing data with `$HOME` paths
@@ -83,14 +83,14 @@ to grant access and then symlink the Woggle paths to the correct locations.
 
 ```sh
 flatpak override --user \
-  --filesystem=~/.cache/halloy:create \
-  --filesystem=~/.config/halloy:create \
-  --filesystem=~/.local/share/halloy:create \
+  --filesystem=~/.cache/woggle:create \
+  --filesystem=~/.config/woggle:create \
+  --filesystem=~/.local/share/woggle:create \
   io.github.WoggleSL.Woggle
 
-ln -s ~/.cache/halloy ~/.var/app/io.github.WoggleSL.Woggle/cache/halloy
-ln -s ~/.config/halloy ~/.var/app/io.github.WoggleSL.Woggle/config/halloy
-ln -s ~/.local/share/halloy ~/.var/app/io.github.WoggleSL.Woggle/data/halloy
+ln -s ~/.cache/woggle ~/.var/app/io.github.WoggleSL.Woggle/cache/woggle
+ln -s ~/.config/woggle ~/.var/app/io.github.WoggleSL.Woggle/config/woggle
+ln -s ~/.local/share/woggle ~/.var/app/io.github.WoggleSL.Woggle/data/woggle
 ```
 
 Your configuration data will now be shared with the `$HOME` paths.

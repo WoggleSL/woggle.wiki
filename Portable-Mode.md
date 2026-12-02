@@ -8,4 +8,4 @@ To enable portable mode for Woggle, simply place the `config.toml` file in the s
 └── config.toml
 ```
 
-Or you can set the `HALLOY_PORTABLE_DIR` environment variable to a valid directory path explicitly.
+Or you can set the `WOGGLE_PORTABLE_DIR` environment variable to a valid directory path explicitly.

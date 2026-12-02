@@ -8,8 +8,8 @@ Woggle vedligeholdes af R3d.
 - Discord: `akai_shi.`
 - Fejl og idéer: [issues på GitHub](https://github.com/WoggleSL/woggle/issues)
 
-Fejl, der også sker i almindelig Halloy, hører hjemme upstream hos [squidowl/halloy](https://github.com/squidowl/halloy/issues).
+Fejl, der også sker i almindelig Halloy, hører hjemme upstream hos [squidowl/halloy](https://github.com/squidowl/woggle/issues).
 
 ## Upstream
 
-Woggle er bygget på [Halloy](https://github.com/squidowl/halloy), som vedligeholdes af andymandias, casperstorm og tarkah. Stor tak til alle Halloys [bidragsydere](https://github.com/squidowl/halloy/graphs/contributors). Halloys egen kanal er `#halloy` på [Libera.Chat](https://libera.chat/).
+Woggle er bygget på [Halloy](https://github.com/squidowl/halloy), som vedligeholdes af andymandias, casperstorm og tarkah. Stor tak til alle Halloys [bidragsydere](https://github.com/squidowl/woggle/graphs/contributors). Halloys egen kanal er `#halloy` på [Libera.Chat](https://libera.chat/).

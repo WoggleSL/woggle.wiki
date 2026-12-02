@@ -9,16 +9,16 @@ Denne siden er en oversettelse. Hjelp til å forbedre den: [rediger på GitHub](
 
 ## Fjern data
 
-Woggle deler mapper med Halloy. Hvis du også bruker Halloy, slett bare filene som hører til Woggle.
+Fra v1.2.0 har Woggle alt i egne `woggle`-mapper, så å slette dem rører ikke Halloy. v1.1.0 og eldre delte `halloy`-mappene med Halloy: bruker du også Halloy, slett bare filene som hører til Woggle der.
 
 ### Historikk, logger og andre tilstandsdata
 
-* Windows: `%AppData%\Roaming\halloy`
-* Linux: `$XDG_DATA_HOME/halloy` eller `$HOME/.local/share/halloy`
+* Windows: `%AppData%\Roaming\woggle`
+* Linux: `$XDG_DATA_HOME/woggle` eller `$HOME/.local/share/woggle`
 
 ### Konfigurasjon og temaer
 
 Konfigurasjon (inkludert egne tillegg til flaggelistene i `flags/`), lyder og temaer:
 
-* Windows: `%AppData%\halloy`
-* Linux: `$XDG_CONFIG_HOME/halloy` eller `$HOME/.config/halloy`
+* Windows: `%AppData%\woggle`
+* Linux: `$XDG_CONFIG_HOME/woggle` eller `$HOME/.config/woggle`

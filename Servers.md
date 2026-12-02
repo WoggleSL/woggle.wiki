@@ -1314,9 +1314,9 @@ for an example.
 
 Logs of **all** IRC messages received from and sent to and the server (logged messages may contain sensitive information and will be stored in plain text).  Log files can be found in:
 
-* Windows: `%AppData%\Roaming\halloy\irc_protocol_logs\<name>\`
-* macOS: `~/Library/Application Support/halloy/irc_protocol_logs/<name>/` or `$HOME/.local/share/halloy/irc_protocol_logs/<name>/`
-* Linux: `$XDG_DATA_HOME/halloy/irc_protocol_logs/<name>/`, `$HOME/.local/share/halloy/irc_protocol_logs/<name>/`, or `$HOME/.var/app/io.github.WoggleSL.Woggle/data/halloy/irc_protocol_logs/<name>/` (Flatpak)
+* Windows: `%AppData%\Roaming\woggle\irc_protocol_logs\<name>\`
+* macOS: `~/Library/Application Support/woggle/irc_protocol_logs/<name>/` or `$HOME/.local/share/woggle/irc_protocol_logs/<name>/`
+* Linux: `$XDG_DATA_HOME/woggle/irc_protocol_logs/<name>/`, `$HOME/.local/share/woggle/irc_protocol_logs/<name>/`, or `$HOME/.var/app/io.github.WoggleSL.Woggle/data/woggle/irc_protocol_logs/<name>/` (Flatpak)
 
 > [!NOTE]
 > In case the server is connected via a bouncer the server logs directory will be nested under the bouncer name.
@@ -1370,4 +1370,4 @@ timestamp = "utc"
 
 [^1]: Windows path strings should usually be specified as literal strings (e.g. `'C:\Users\Default\'`), otherwise directory separators will need to be escaped (e.g. `"C:\\Users\\Default\\"`).
 
-[^2]: Relative paths are prefixed with the config directory (i.e. if you have your config.toml in `/home/me/.config/halloy/config.toml`, path `.passwd/libera` will be converted to `/home/me/.config/halloy/.passwd/libera`).
+[^2]: Relative paths are prefixed with the config directory (i.e. if you have your config.toml in `/home/me/.config/woggle/config.toml`, path `.passwd/libera` will be converted to `/home/me/.config/woggle/.passwd/libera`).

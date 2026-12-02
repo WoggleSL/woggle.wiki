@@ -18,7 +18,7 @@ server = "irc.libera.chat"
 
 nickname = "foobar"
 sasl.plain.username = "foobar"
-sasl.plain.password_file = "~/.config/halloy/password"
+sasl.plain.password_file = "~/.config/woggle/password"
 
 channels = ["#woggle"]
 ```
@@ -30,7 +30,7 @@ Using a file for nickname password authentication with NickServ:
 server = "irc.libera.chat"
 
 nickname = "foobar"
-nick_password_file = "~/.config/halloy/password"
+nick_password_file = "~/.config/woggle/password"
 
 channels = ["#woggle"]
 ```

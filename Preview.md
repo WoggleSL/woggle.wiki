@@ -389,9 +389,9 @@ animation = "animate-on-hover"
 
 Settings to control how the image cache is managed. The cache is stored in:
 
-- Windows: `%AppData%\Roaming\Local\halloy\previews\images\`
-- macOS: `~/Library/Caches/halloy/previews/images/` or `$HOME/.cache/halloy/previews/images/`
-- Linux: `$XDG_CACHE_HOME/halloy/previews/images/`, `$HOME/.cache/halloy/previews/images/`, or `$HOME/.var/app/io.github.WoggleSL.Woggle/cache/halloy/previews/images/` (Flatpak)
+- Windows: `%AppData%\Roaming\Local\woggle\previews\images\`
+- macOS: `~/Library/Caches/woggle/previews/images/` or `$HOME/.cache/woggle/previews/images/`
+- Linux: `$XDG_CACHE_HOME/woggle/previews/images/`, `$HOME/.cache/woggle/previews/images/`, or `$HOME/.var/app/io.github.WoggleSL.Woggle/cache/woggle/previews/images/` (Flatpak)
 
 ### `max_size`
 
