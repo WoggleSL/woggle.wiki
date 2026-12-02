@@ -2,12 +2,12 @@
 
 Compared with [Halloy 2026.10](https://github.com/squidowl/halloy/tree/2026.10). Counts are non-empty lines. This page is updated automatically on every push to `main`.
 
-Updated 2026-12-02 15:52 UTC, commit `fb1c48c`.
+Updated 2026-12-02 16:46 UTC, commit `6904d23`.
 
 | | Halloy | Woggle | Change |
 |---|---:|---:|---:|
-| **All counted lines** | 105,022 | 113,031 | +7.6 % |
-| **Rust** | 96,265 | 108,193 | +12.4 % |
+| **All counted lines** | 105,022 | 113,050 | +7.6 % |
+| **Rust** | 96,265 | 108,212 | +12.4 % |
 | Markdown | 7,085 | 191 | -97.3 % |
 | Python | 0 | 477 | new |
 | SVG | 139 | 281 | +102.2 % |
@@ -16,7 +16,7 @@ Updated 2026-12-02 15:52 UTC, commit `fb1c48c`.
 | Text (flag lists etc.) | 29 | 1,944 | +6603.4 % |
 | YAML | 691 | 522 | -24.5 % |
 
-Lines added: **16,016** · lines removed: **8,007** · files changed: **233** (new files: 95).
+Lines added: **16,039** · lines removed: **8,011** · files changed: **233** (new files: 95).
 
 ## Most changed files
 
@@ -31,8 +31,8 @@ Lines added: **16,016** · lines removed: **8,007** · files changed: **233** (n
 | `docs/configuration/servers.md` | 0 | 958 |
 | `data/src/behaviour.rs` | 904 | 0 |
 | `data/src/flags.rs` | 801 | 0 |
+| `src/screen/dashboard/sidebar.rs` | 499 | 70 |
 | `src/buffer/context_menu.rs` | 535 | 10 |
-| `src/screen/dashboard/sidebar.rs` | 476 | 66 |
 | `docs/configuration/sidebar.md` | 0 | 397 |
 | `src/modal/chat_logs.rs` | 378 | 0 |
 | `docs/configuration/preview.md` | 0 | 359 |
