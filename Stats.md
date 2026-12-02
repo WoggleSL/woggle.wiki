@@ -2,12 +2,12 @@
 
 Compared with [Halloy 2026.10](https://github.com/squidowl/halloy/tree/2026.10). Counts are non-empty lines. This page is updated automatically on every push to `main`.
 
-Updated 2026-12-02 21:25 UTC, commit `2d96c8c`.
+Updated 2026-12-02 21:27 UTC, commit `572acfd`.
 
 | | Halloy | Woggle | Change |
 |---|---:|---:|---:|
-| **All counted lines** | 105,022 | 113,905 | +8.5 % |
-| **Rust** | 96,265 | 108,971 | +13.2 % |
+| **All counted lines** | 105,022 | 113,978 | +8.5 % |
+| **Rust** | 96,265 | 109,044 | +13.3 % |
 | Markdown | 7,085 | 203 | -97.1 % |
 | Python | 0 | 477 | new |
 | SVG | 139 | 281 | +102.2 % |
@@ -16,7 +16,7 @@ Updated 2026-12-02 21:25 UTC, commit `2d96c8c`.
 | Text (flag lists etc.) | 29 | 1,931 | +6558.6 % |
 | YAML | 691 | 623 | -9.8 % |
 
-Lines added: **16,909** · lines removed: **8,026** · files changed: **239** (new files: 96).
+Lines added: **16,982** · lines removed: **8,026** · files changed: **239** (new files: 96).
 
 ## Most changed files
 
@@ -27,7 +27,7 @@ Lines added: **16,909** · lines removed: **8,026** · files changed: **239** (n
 | `data/src/config/scoutlink.rs` | 1,273 | 0 |
 | `data/src/woggle_mod.rs` | 1,104 | 0 |
 | `CHANGELOG.md` | 55 | 1,049 |
-| `data/src/client.rs` | 1,004 | 8 |
+| `data/src/client.rs` | 1,038 | 8 |
 | `docs/configuration/servers.md` | 0 | 958 |
 | `data/src/behaviour.rs` | 904 | 0 |
 | `data/src/flags.rs` | 837 | 0 |
