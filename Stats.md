@@ -1,39 +1,39 @@
 # Woggle stats
 
-Compared with [Halloy 2026.10](https://github.com/squidowl/halloy/tree/2026.10). Counts are non-empty lines. This file is updated automatically on every push.
+Compared with [Halloy 2026.10](https://github.com/squidowl/halloy/tree/2026.10). Counts are non-empty lines. This page is updated automatically on every push to `main`.
 
-Updated 2026-12-02 12:44 UTC, commit `7502568`.
+Updated 2026-12-02 13:34 UTC, commit `9b60c3b`.
 
 | | Halloy | Woggle | Change |
 |---|---:|---:|---:|
-| **All counted lines** | 105,022 | 118,234 | +12.6 % |
-| **Rust** | 96,265 | 107,807 | +12.0 % |
-| Markdown | 7,085 | 6,136 | -13.4 % |
+| **All counted lines** | 105,022 | 112,684 | +7.3 % |
+| **Rust** | 96,265 | 108,193 | +12.4 % |
+| Markdown | 7,085 | 191 | -97.3 % |
 | Python | 0 | 477 | new |
-| SVG | 139 | 329 | +136.7 % |
+| SVG | 139 | 281 | +102.2 % |
 | Shell | 339 | 339 | +0.0 % |
 | TOML | 474 | 1,084 | +128.7 % |
-| Text (flag lists etc.) | 29 | 1,901 | +6455.2 % |
-| YAML | 691 | 161 | -76.7 % |
+| Text (flag lists etc.) | 29 | 1,944 | +6603.4 % |
+| YAML | 691 | 175 | -74.7 % |
 
-Lines added: **15,386** · lines removed: **2,174** · files changed: **154** (new files: 90).
+Lines added: **15,669** · lines removed: **8,007** · files changed: **227** (new files: 89).
 
 ## Most changed files
 
 | File | Added | Removed |
 |---|---:|---:|
 | `src/modal/scoutlink.rs` | 1,363 | 0 |
+| `docs/configuration/buffer.md` | 0 | 1,342 |
 | `data/src/config/scoutlink.rs` | 1,150 | 0 |
 | `CHANGELOG.md` | 43 | 1,049 |
-| `data/src/client.rs` | 958 | 8 |
+| `data/src/woggle_mod.rs` | 1,000 | 0 |
+| `data/src/client.rs` | 986 | 8 |
+| `docs/configuration/servers.md` | 0 | 958 |
 | `data/src/behaviour.rs` | 904 | 0 |
-| `data/src/woggle_mod.rs` | 822 | 0 |
-| `data/src/flags.rs` | 754 | 0 |
+| `data/src/flags.rs` | 801 | 0 |
 | `src/buffer/context_menu.rs` | 535 | 10 |
 | `src/screen/dashboard/sidebar.rs` | 476 | 66 |
+| `docs/configuration/sidebar.md` | 0 | 397 |
 | `src/modal/chat_logs.rs` | 378 | 0 |
+| `docs/configuration/preview.md` | 0 | 359 |
 | `data/src/chatlog.rs` | 344 | 0 |
-| `data/src/ntfy.rs` | 336 | 0 |
-| `src/modal/channel_modes.rs` | 329 | 0 |
-| `scoutlink/quick.toml` | 283 | 0 |
-| `data/src/flags/norm.rs` | 279 | 0 |
