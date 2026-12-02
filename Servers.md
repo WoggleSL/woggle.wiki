@@ -1243,7 +1243,7 @@ who_poll_in_flight_limit = 1
 
 [IRCv3 capabilities](https://ircv3.net/irc/) to **not** request from the server.
 
-With the exception of `no-implicit-names`, all [supported IRCv3 capabilities](Home#ircv3-capabilities) that are available are requested by default.
+With the exception of `no-implicit-names`, all [supported IRCv3 capabilities](https://github.com/squidowl/halloy#ircv3-capabilities) (Woggle supports the same ones as Halloy) that are available are requested by default.
 
 ```toml
 # Type: array of strings
