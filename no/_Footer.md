@@ -1,0 +1,1 @@
+**Woggle**: IRC-klient for moderering, laget for ScoutLink-chanops, basert på [Halloy](https://github.com/squidowl/halloy) · Ikke et offisielt ScoutLink-produkt ([bruk av logo](https://github.com/WoggleSL/woggle/blob/main/LOGO-USAGE.md)) · Fant du en feil? [Opprett en issue](https://github.com/WoggleSL/woggle/issues) eller rediger siden.
