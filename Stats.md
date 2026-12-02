@@ -2,21 +2,21 @@
 
 Compared with [Halloy 2026.10](https://github.com/squidowl/halloy/tree/2026.10). Counts are non-empty lines. This page is updated automatically on every push to `main`.
 
-Updated 2026-12-02 21:00 UTC, commit `d16ef1f`.
+Updated 2026-12-02 21:00 UTC, commit `547874e`.
 
 | | Halloy | Woggle | Change |
 |---|---:|---:|---:|
-| **All counted lines** | 105,022 | 113,493 | +8.1 % |
+| **All counted lines** | 105,022 | 113,480 | +8.1 % |
 | **Rust** | 96,265 | 108,580 | +12.8 % |
 | Markdown | 7,085 | 203 | -97.1 % |
 | Python | 0 | 477 | new |
 | SVG | 139 | 281 | +102.2 % |
 | Shell | 339 | 335 | -1.2 % |
 | TOML | 474 | 1,084 | +128.7 % |
-| Text (flag lists etc.) | 29 | 1,944 | +6603.4 % |
+| Text (flag lists etc.) | 29 | 1,931 | +6558.6 % |
 | YAML | 691 | 589 | -14.8 % |
 
-Lines added: **16,497** · lines removed: **8,026** · files changed: **238** (new files: 95).
+Lines added: **16,484** · lines removed: **8,026** · files changed: **238** (new files: 95).
 
 ## Most changed files
 
