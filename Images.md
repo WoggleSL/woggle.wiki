@@ -3,7 +3,7 @@ Every picture in this wiki, where it is used and what keeps it current. This pag
 
 To use a picture on a page: `![Description](images/file.png)`. To add a new one, upload it in the page editor (drag it into the text box), or add a screenshot scene in `tools/wiki-scenes.toml` so it stays up to date.
 
-**51 pictures** · 14 retaken automatically · 15 not used
+**57 pictures** · 20 retaken automatically · 21 not used
 
 ## Screenshots and banners
 
@@ -13,14 +13,20 @@ To use a picture on a page: `![Description](images/file.png)`. To add a new one,
 | <img src="images/banner.png" width="260" alt="banner.png"> | `images/banner.png` | **Not used** | By hand |
 | <img src="images/channel-modes.png" width="260" alt="channel-modes.png"> | `images/channel-modes.png` | [Windows and Menus](Windows-and-Menus) + 3 translated | Retaken automatically (scene `channel:modes`) |
 | <img src="images/chat-logs.png" width="260" alt="chat-logs.png"> | `images/chat-logs.png` | [Features](Features), [Windows and Menus](Windows-and-Menus) + 6 translated | Retaken automatically (scene `chat-logs`) |
+| <img src="images/flag-viewer-list.png" width="260" alt="flag-viewer-list.png"> | `images/flag-viewer-list.png` | **Not used** | Retaken automatically (scene `flag-viewer:list`) |
+| <img src="images/flag-viewer.png" width="260" alt="flag-viewer.png"> | `images/flag-viewer.png` | **Not used** | Retaken automatically (scene `flag-viewer`) |
 | <img src="images/flags.png" width="260" alt="flags.png"> | `images/flags.png` | [Features](Features), [Windows and Menus](Windows-and-Menus) + 6 translated | Retaken automatically (scene `channel:flags`) |
+| <img src="images/list-editor.png" width="260" alt="list-editor.png"> | `images/list-editor.png` | **Not used** | Retaken automatically (scene `list-editor`) |
 | <img src="images/menu.png" width="260" alt="menu.png"> | `images/menu.png` | [Features](Features), [Windows and Menus](Windows-and-Menus) + 6 translated | Retaken automatically (scene `menu`) |
 | <img src="images/nicklist.png" width="260" alt="nicklist.png"> | `images/nicklist.png` | [Features](Features) + 3 translated | Retaken automatically (scene `channel:nicklist`) |
 | <img src="images/panel.png" width="260" alt="panel.png"> | `images/panel.png` | [Features](Features), [Windows and Menus](Windows-and-Menus) + 6 translated | Retaken automatically (scene `panel`) |
 | <img src="images/quick-chat.png" width="260" alt="quick-chat.png"> | `images/quick-chat.png` | [Features](Features), [Windows and Menus](Windows-and-Menus) + 6 translated | Retaken automatically (scene `quick-chat`) |
+| <img src="images/settings-autoreply.png" width="260" alt="settings-autoreply.png"> | `images/settings-autoreply.png` | **Not used** | Retaken automatically (scene `settings:autoreply`) |
 | <img src="images/settings-connection.png" width="260" alt="settings-connection.png"> | `images/settings-connection.png` | [Windows and Menus](Windows-and-Menus) + 3 translated | Retaken automatically (scene `settings:connection`) |
 | <img src="images/settings-flags.png" width="260" alt="settings-flags.png"> | `images/settings-flags.png` | [Features](Features), [Windows and Menus](Windows-and-Menus) + 6 translated | Retaken automatically (scene `settings:flags`) |
+| <img src="images/settings-keyboard-conflict.png" width="260" alt="settings-keyboard-conflict.png"> | `images/settings-keyboard-conflict.png` | **Not used** | Retaken automatically (scene `settings:keyboard-conflict`) |
 | <img src="images/settings-keyboard.png" width="260" alt="settings-keyboard.png"> | `images/settings-keyboard.png` | **Not used** | Retaken automatically (scene `settings:keyboard`) |
+| <img src="images/settings-moderation.png" width="260" alt="settings-moderation.png"> | `images/settings-moderation.png` | **Not used** | Retaken automatically (scene `settings:moderation`) |
 | <img src="images/settings-ntfy.png" width="260" alt="settings-ntfy.png"> | `images/settings-ntfy.png` | [Windows and Menus](Windows-and-Menus) + 3 translated | Retaken automatically (scene `settings:ntfy`) |
 | <img src="images/settings.png" width="260" alt="settings.png"> | `images/settings.png` | [Features](Features), [Windows and Menus](Windows-and-Menus) + 6 translated | Retaken automatically (scene `settings:appearance`) |
 | <img src="images/whois.png" width="260" alt="whois.png"> | `images/whois.png` | [Features](Features), [Windows and Menus](Windows-and-Menus) + 6 translated | Retaken automatically (scene `whois`) |
