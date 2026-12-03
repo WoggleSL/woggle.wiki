@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="376" viewBox="0 0 760 376" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" role="img" aria-label="Most changed parts of the code compared with Halloy">
+<title>Most changed parts of the code compared with Halloy</title>
+<rect width="760" height="376" fill="#0d1117"/>
+<rect x="0" y="5" width="10" height="10" rx="2" fill="#338ced"/>
+<text x="15.0" y="14.0" fill="#9198a1" text-anchor="start" font-size="12" font-weight="400">Added</text>
+<rect x="62.0" y="5" width="10" height="10" rx="2" fill="#e76624"/>
+<text x="77.0" y="14.0" fill="#9198a1" text-anchor="start" font-size="12" font-weight="400">Removed</text>
+<line x1="200.0" y1="26.0" x2="200.0" y2="354.0" stroke="#30363d" stroke-width="1"/>
+<text x="200.0" y="368.0" fill="#9198a1" text-anchor="middle" font-size="11" font-weight="400">0</text>
+<line x1="322.5" y1="26.0" x2="322.5" y2="354.0" stroke="#30363d" stroke-width="1"/>
+<text x="322.5" y="368.0" fill="#9198a1" text-anchor="middle" font-size="11" font-weight="400">2,000</text>
+<line x1="445.0" y1="26.0" x2="445.0" y2="354.0" stroke="#30363d" stroke-width="1"/>
+<text x="445.0" y="368.0" fill="#9198a1" text-anchor="middle" font-size="11" font-weight="400">4,000</text>
+<line x1="567.5" y1="26.0" x2="567.5" y2="354.0" stroke="#30363d" stroke-width="1"/>
+<text x="567.5" y="368.0" fill="#9198a1" text-anchor="middle" font-size="11" font-weight="400">6,000</text>
+<line x1="690.0" y1="26.0" x2="690.0" y2="354.0" stroke="#30363d" stroke-width="1"/>
+<text x="690.0" y="368.0" fill="#9198a1" text-anchor="middle" font-size="11" font-weight="400">8,000</text>
+<text x="190.0" y="50.0" fill="#e6edf3" text-anchor="end" font-size="12" font-weight="400">data/src (top level)</text>
+<path d="M200.0,34.0 h368.9 a4,4 0 0 1 4,4 v2.0 a4,4 0 0 1 -4,4 h-368.9 z" fill="#338ced"><title>data/src (top level) · Added: 6,088</title></path>
+<text x="578.9" y="42.0" fill="#9198a1" text-anchor="start" font-size="11" font-weight="400">6,088</text>
+<path d="M200.0,46.0 h3.3 a3.338125,3.338125 0 0 1 3.338125,3.338125 v3.3 a3.338125,3.338125 0 0 1 -3.338125,3.338125 h-3.3 z" fill="#e76624"><title>data/src (top level) · Removed: 109</title></path>
+<text x="212.7" y="54.0" fill="#9198a1" text-anchor="start" font-size="11" font-weight="400">109</text>
+<text x="190.0" y="82.0" fill="#e6edf3" text-anchor="end" font-size="12" font-weight="400">docs</text>
+<path d="M200.0,66.0 h1.0 a1.04125,1.04125 0 0 1 1.04125,1.04125 v7.9 a1.04125,1.04125 0 0 1 -1.04125,1.04125 h-1.0 z" fill="#338ced"><title>docs · Added: 34</title></path>
+<text x="208.1" y="74.0" fill="#9198a1" text-anchor="start" font-size="11" font-weight="400">34</text>
+<path d="M200.0,78.0 h363.1 a4,4 0 0 1 4,4 v2.0 a4,4 0 0 1 -4,4 h-363.1 z" fill="#e76624"><title>docs · Removed: 5,993</title></path>
+<text x="573.1" y="86.0" fill="#9198a1" text-anchor="start" font-size="11" font-weight="400">5,993</text>
+<text x="190.0" y="114.0" fill="#e6edf3" text-anchor="end" font-size="12" font-weight="400">src/modal</text>
+<path d="M200.0,98.0 h243.9 a4,4 0 0 1 4,4 v2.0 a4,4 0 0 1 -4,4 h-243.9 z" fill="#338ced"><title>src/modal · Added: 4,048</title></path>
+<text x="453.9" y="106.0" fill="#9198a1" text-anchor="start" font-size="11" font-weight="400">4,048</text>
+<path d="M200.0,110.0 h0.2 a0.245,0.245 0 0 1 0.245,0.245 v9.5 a0.245,0.245 0 0 1 -0.245,0.245 h-0.2 z" fill="#e76624"><title>src/modal · Removed: 8</title></path>
+<text x="206.5" y="118.0" fill="#9198a1" text-anchor="start" font-size="11" font-weight="400">8</text>
+<text x="190.0" y="146.0" fill="#e6edf3" text-anchor="end" font-size="12" font-weight="400">.github</text>
+<path d="M200.0,130.0 h141.5 a4,4 0 0 1 4,4 v2.0 a4,4 0 0 1 -4,4 h-141.5 z" fill="#338ced"><title>.github · Added: 2,375</title></path>
+<text x="351.5" y="138.0" fill="#9198a1" text-anchor="start" font-size="11" font-weight="400">2,375</text>
+<path d="M200.0,142.0 h38.3 a4,4 0 0 1 4,4 v2.0 a4,4 0 0 1 -4,4 h-38.3 z" fill="#e76624"><title>.github · Removed: 691</title></path>
+<text x="248.3" y="150.0" fill="#9198a1" text-anchor="start" font-size="11" font-weight="400">691</text>
+<text x="190.0" y="178.0" fill="#e6edf3" text-anchor="end" font-size="12" font-weight="400">flags</text>
+<path d="M200.0,162.0 h113.7 a4,4 0 0 1 4,4 v2.0 a4,4 0 0 1 -4,4 h-113.7 z" fill="#338ced"><title>flags · Added: 1,921</title></path>
+<text x="323.7" y="170.0" fill="#9198a1" text-anchor="start" font-size="11" font-weight="400">1,921</text>
+<text x="206.0" y="182.0" fill="#9198a1" text-anchor="start" font-size="11" font-weight="400">0</text>
+<text x="190.0" y="210.0" fill="#e6edf3" text-anchor="end" font-size="12" font-weight="400">data/src/config</text>
+<path d="M200.0,194.0 h102.9 a4,4 0 0 1 4,4 v2.0 a4,4 0 0 1 -4,4 h-102.9 z" fill="#338ced"><title>data/src/config · Added: 1,746</title></path>
+<text x="312.9" y="202.0" fill="#9198a1" text-anchor="start" font-size="11" font-weight="400">1,746</text>
+<path d="M200.0,206.0 h1.0 a1.04125,1.04125 0 0 1 1.04125,1.04125 v7.9 a1.04125,1.04125 0 0 1 -1.04125,1.04125 h-1.0 z" fill="#e76624"><title>data/src/config · Removed: 34</title></path>
+<text x="208.1" y="214.0" fill="#9198a1" text-anchor="start" font-size="11" font-weight="400">34</text>
+<text x="190.0" y="242.0" fill="#e6edf3" text-anchor="end" font-size="12" font-weight="400">tools</text>
+<path d="M200.0,226.0 h104.9 a4,4 0 0 1 4,4 v2.0 a4,4 0 0 1 -4,4 h-104.9 z" fill="#338ced"><title>tools · Added: 1,778</title></path>
+<text x="314.9" y="234.0" fill="#9198a1" text-anchor="start" font-size="11" font-weight="400">1,778</text>
+<text x="206.0" y="246.0" fill="#9198a1" text-anchor="start" font-size="11" font-weight="400">0</text>
+<text x="190.0" y="274.0" fill="#e6edf3" text-anchor="end" font-size="12" font-weight="400">(repository root)</text>
+<path d="M200.0,258.0 h15.7 a4,4 0 0 1 4,4 v2.0 a4,4 0 0 1 -4,4 h-15.7 z" fill="#338ced"><title>(repository root) · Added: 321</title></path>
+<text x="225.7" y="266.0" fill="#9198a1" text-anchor="start" font-size="11" font-weight="400">321</text>
+<path d="M200.0,270.0 h65.9 a4,4 0 0 1 4,4 v2.0 a4,4 0 0 1 -4,4 h-65.9 z" fill="#e76624"><title>(repository root) · Removed: 1,141</title></path>
+<text x="275.9" y="278.0" fill="#9198a1" text-anchor="start" font-size="11" font-weight="400">1,141</text>
+<text x="190.0" y="306.0" fill="#e6edf3" text-anchor="end" font-size="12" font-weight="400">src/buffer</text>
+<path d="M200.0,290.0 h77.2 a4,4 0 0 1 4,4 v2.0 a4,4 0 0 1 -4,4 h-77.2 z" fill="#338ced"><title>src/buffer · Added: 1,325</title></path>
+<text x="287.2" y="298.0" fill="#9198a1" text-anchor="start" font-size="11" font-weight="400">1,325</text>
+<path d="M200.0,302.0 h2.4 a2.419375,2.419375 0 0 1 2.419375,2.419375 v5.2 a2.419375,2.419375 0 0 1 -2.419375,2.419375 h-2.4 z" fill="#e76624"><title>src/buffer · Removed: 79</title></path>
+<text x="210.8" y="310.0" fill="#9198a1" text-anchor="start" font-size="11" font-weight="400">79</text>
+<text x="190.0" y="338.0" fill="#e6edf3" text-anchor="end" font-size="12" font-weight="400">src/screen</text>
+<path d="M200.0,322.0 h56.0 a4,4 0 0 1 4,4 v2.0 a4,4 0 0 1 -4,4 h-56.0 z" fill="#338ced"><title>src/screen · Added: 980</title></path>
+<text x="266.0" y="330.0" fill="#9198a1" text-anchor="start" font-size="11" font-weight="400">980</text>
+<path d="M200.0,334.0 h3.1 a3.0625,3.0625 0 0 1 3.0625,3.0625 v3.9 a3.0625,3.0625 0 0 1 -3.0625,3.0625 h-3.1 z" fill="#e76624"><title>src/screen · Removed: 100</title></path>
+<text x="212.1" y="342.0" fill="#9198a1" text-anchor="start" font-size="11" font-weight="400">100</text>
+<line x1="200.0" y1="26.0" x2="200.0" y2="354.0" stroke="#9198a1" stroke-width="1"/>
+</svg>

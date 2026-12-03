@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="112" viewBox="0 0 760 112" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" role="img" aria-label="Lines in Woggle today, by who wrote them">
+<title>Lines in Woggle today, by who wrote them</title>
+<rect width="760" height="112" fill="#0d1117"/>
+<line x1="220.0" y1="4.0" x2="220.0" y2="90.0" stroke="#30363d" stroke-width="1"/>
+<text x="220.0" y="104.0" fill="#9198a1" text-anchor="middle" font-size="11" font-weight="400">0</text>
+<line x1="314.0" y1="4.0" x2="314.0" y2="90.0" stroke="#30363d" stroke-width="1"/>
+<text x="314.0" y="104.0" fill="#9198a1" text-anchor="middle" font-size="11" font-weight="400">5,000</text>
+<line x1="408.0" y1="4.0" x2="408.0" y2="90.0" stroke="#30363d" stroke-width="1"/>
+<text x="408.0" y="104.0" fill="#9198a1" text-anchor="middle" font-size="11" font-weight="400">10,000</text>
+<line x1="502.0" y1="4.0" x2="502.0" y2="90.0" stroke="#30363d" stroke-width="1"/>
+<text x="502.0" y="104.0" fill="#9198a1" text-anchor="middle" font-size="11" font-weight="400">15,000</text>
+<line x1="596.0" y1="4.0" x2="596.0" y2="90.0" stroke="#30363d" stroke-width="1"/>
+<text x="596.0" y="104.0" fill="#9198a1" text-anchor="middle" font-size="11" font-weight="400">20,000</text>
+<line x1="690.0" y1="4.0" x2="690.0" y2="90.0" stroke="#30363d" stroke-width="1"/>
+<text x="690.0" y="104.0" fill="#9198a1" text-anchor="middle" font-size="11" font-weight="400">25,000</text>
+<text x="210.0" y="25.0" fill="#e6edf3" text-anchor="end" font-size="12" font-weight="400">R3d (@R3disme)</text>
+<path d="M220.0,13.0 h444.5 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-444.5 z" fill="#338ced"><title>R3d (@R3disme) · Lines: 23,855</title></path>
+<text x="674.5" y="25.0" fill="#9198a1" text-anchor="start" font-size="11" font-weight="400">23,855</text>
+<text x="210.0" y="51.0" fill="#e6edf3" text-anchor="end" font-size="12" font-weight="400">github-actions[bot]</text>
+<path d="M220.0,39.0 h0.2 a0.235,0.235 0 0 1 0.235,0.235 v13.5 a0.235,0.235 0 0 1 -0.235,0.235 h-0.2 z" fill="#338ced"><title>github-actions[bot] · Lines: 25</title></path>
+<text x="226.5" y="51.0" fill="#9198a1" text-anchor="start" font-size="11" font-weight="400">25</text>
+<text x="210.0" y="77.0" fill="#e6edf3" text-anchor="end" font-size="12" font-weight="400">dependabot[bot]</text>
+<path d="M220.0,65.0 h0.0 a0.0282,0.0282 0 0 1 0.0282,0.0282 v13.9 a0.0282,0.0282 0 0 1 -0.0282,0.0282 h-0.0 z" fill="#338ced"><title>dependabot[bot] · Lines: 3</title></path>
+<text x="226.1" y="77.0" fill="#9198a1" text-anchor="start" font-size="11" font-weight="400">3</text>
+<line x1="220.0" y1="4.0" x2="220.0" y2="90.0" stroke="#9198a1" stroke-width="1"/>
+</svg>

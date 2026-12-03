@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" role="img" aria-label="Lines added and removed since the fork, commit by commit">
+<title>Lines added and removed since the fork, commit by commit</title>
+<rect width="760" height="300" fill="#0d1117"/>
+<rect x="0" y="5" width="10" height="10" rx="2" fill="#338ced"/>
+<text x="15.0" y="14.0" fill="#9198a1" text-anchor="start" font-size="12" font-weight="400">Added</text>
+<rect x="62.0" y="5" width="10" height="10" rx="2" fill="#e76624"/>
+<text x="77.0" y="14.0" fill="#9198a1" text-anchor="start" font-size="12" font-weight="400">Removed</text>
+<line x1="60.0" y1="270.0" x2="650.0" y2="270.0" stroke="#30363d" stroke-width="1"/>
+<text x="52.0" y="274.0" fill="#9198a1" text-anchor="end" font-size="11" font-weight="400">0</text>
+<line x1="60.0" y1="210.0" x2="650.0" y2="210.0" stroke="#30363d" stroke-width="1"/>
+<text x="52.0" y="214.0" fill="#9198a1" text-anchor="end" font-size="11" font-weight="400">10,000</text>
+<line x1="60.0" y1="150.0" x2="650.0" y2="150.0" stroke="#30363d" stroke-width="1"/>
+<text x="52.0" y="154.0" fill="#9198a1" text-anchor="end" font-size="11" font-weight="400">20,000</text>
+<line x1="60.0" y1="90.0" x2="650.0" y2="90.0" stroke="#30363d" stroke-width="1"/>
+<text x="52.0" y="94.0" fill="#9198a1" text-anchor="end" font-size="11" font-weight="400">30,000</text>
+<line x1="60.0" y1="30.0" x2="650.0" y2="30.0" stroke="#30363d" stroke-width="1"/>
+<text x="52.0" y="34.0" fill="#9198a1" text-anchor="end" font-size="11" font-weight="400">40,000</text>
+<line x1="80.9" y1="270.0" x2="80.9" y2="274.0" stroke="#9198a1" stroke-width="1"/>
+<text x="80.9" y="288.0" fill="#9198a1" text-anchor="middle" font-size="11" font-weight="400">30 Nov</text>
+<line x1="239.1" y1="270.0" x2="239.1" y2="274.0" stroke="#9198a1" stroke-width="1"/>
+<text x="239.1" y="288.0" fill="#9198a1" text-anchor="middle" font-size="11" font-weight="400">01 Dec</text>
+<line x1="397.3" y1="270.0" x2="397.3" y2="274.0" stroke="#9198a1" stroke-width="1"/>
+<text x="397.3" y="288.0" fill="#9198a1" text-anchor="middle" font-size="11" font-weight="400">02 Dec</text>
+<line x1="555.6" y1="270.0" x2="555.6" y2="274.0" stroke="#9198a1" stroke-width="1"/>
+<text x="555.6" y="288.0" fill="#9198a1" text-anchor="middle" font-size="11" font-weight="400">03 Dec</text>
+<line x1="60.0" y1="270.0" x2="650.0" y2="270.0" stroke="#9198a1" stroke-width="1"/>
+<path d="M60.0,252.8 L67.4,246.9 L144.9,244.8 L150.2,222.9 L152.0,207.3 L158.7,191.5 L162.1,185.4 L163.5,185.4 L167.8,185.4 L174.6,185.1 L204.1,167.7 L301.0,167.6 L315.6,161.5 L315.6,161.5 L479.4,161.0 L479.4,161.0 L481.3,160.9 L481.3,160.9 L482.6,159.3 L482.9,158.6 L483.4,158.3 L484.8,157.9 L486.8,156.7 L502.0,154.6 L507.9,154.4 L508.0,154.4 L508.0,154.4 L534.3,153.9 L534.5,153.8 L534.8,152.5 L535.6,152.3 L535.7,151.5 L535.7,150.6 L535.8,150.2 L535.8,150.2 L535.9,150.1 L535.9,148.9 L536.0,148.6 L536.7,147.9 L537.4,147.0 L538.6,146.7 L538.7,146.7 L538.8,146.0 L539.0,145.6 L539.1,145.3 L539.2,144.8 L626.3,143.5 L627.8,143.3 L627.8,143.3 L627.8,142.8 L627.9,142.5 L627.9,142.4 L628.1,140.7 L628.1,140.5 L630.2,140.0 L633.5,139.9 L633.6,139.6 L633.7,138.7 L633.7,136.2 L634.6,129.4 L634.9,129.1 L636.1,129.1 L637.4,128.4 L637.9,128.4 L638.0,128.4 L638.8,128.3 L639.6,128.2 L644.2,128.2 L645.1,127.4 L645.4,120.0 L645.6,110.3 L645.9,110.3 L646.9,110.0 L648.1,109.9 L648.4,108.7 L648.4,89.9 L650.0,87.1" fill="none" stroke="#338ced" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="650.0" cy="87.1" r="4" fill="#338ced" stroke="#0d1117" stroke-width="2"/>
+<text x="658.0" y="91.1" fill="#e6edf3" text-anchor="start" font-size="11" font-weight="400">Added: 30,478</text>
+<path d="M60.0,265.9 L67.4,264.0 L144.9,262.5 L150.2,261.7 L152.0,255.3 L158.7,253.5 L162.1,253.5 L163.5,253.5 L167.8,253.5 L174.6,253.5 L204.1,243.5 L301.0,243.5 L315.6,242.6 L315.6,242.6 L479.4,242.6 L479.4,242.6 L481.3,242.5 L481.3,242.5 L482.6,242.2 L482.9,242.1 L483.4,241.9 L484.8,190.4 L486.8,190.2 L502.0,190.2 L507.9,190.1 L508.0,190.1 L508.0,190.1 L534.3,190.0 L534.5,190.0 L534.8,189.1 L535.6,189.0 L535.7,188.9 L535.7,188.8 L535.8,188.7 L535.8,188.6 L535.9,188.6 L535.9,188.2 L536.0,188.2 L536.7,188.1 L537.4,187.9 L538.6,187.9 L538.7,187.9 L538.8,187.7 L539.0,187.7 L539.1,187.5 L539.2,187.4 L626.3,187.4 L627.8,187.4 L627.8,187.4 L627.8,187.3 L627.9,187.3 L627.9,187.1 L628.1,186.4 L628.1,186.4 L630.2,186.3 L633.5,186.3 L633.6,186.1 L633.7,185.8 L633.7,185.8 L634.6,183.6 L634.9,183.6 L636.1,183.6 L637.4,183.2 L637.9,183.1 L638.0,183.1 L638.8,183.1 L639.6,183.0 L644.2,182.9 L645.1,182.9 L645.4,182.0 L645.6,182.0 L645.9,182.0 L646.9,182.0 L648.1,181.9 L648.4,181.9 L648.4,173.4 L650.0,173.2" fill="none" stroke="#e76624" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="650.0" cy="173.2" r="4" fill="#e76624" stroke="#0d1117" stroke-width="2"/>
+<text x="658.0" y="177.2" fill="#e6edf3" text-anchor="start" font-size="11" font-weight="400">Removed: 16,136</text>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="376" viewBox="0 0 760 376" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" role="img" aria-label="Biggest changes">
+<title>Biggest changes</title>
+<rect width="760" height="376" fill="#ffffff"/>
+<rect x="0" y="5" width="10" height="10" rx="2" fill="#257de0"/>
+<text x="15.0" y="14.0" fill="#59636e" text-anchor="start" font-size="12" font-weight="400">Added</text>
+<rect x="62.0" y="5" width="10" height="10" rx="2" fill="#f47230"/>
+<text x="77.0" y="14.0" fill="#59636e" text-anchor="start" font-size="12" font-weight="400">Removed</text>
+<line x1="300.0" y1="26.0" x2="300.0" y2="354.0" stroke="#d1d9e0" stroke-width="1"/>
+<text x="300.0" y="368.0" fill="#59636e" text-anchor="middle" font-size="11" font-weight="400">0</text>
+<line x1="378.0" y1="26.0" x2="378.0" y2="354.0" stroke="#d1d9e0" stroke-width="1"/>
+<text x="378.0" y="368.0" fill="#59636e" text-anchor="middle" font-size="11" font-weight="400">2,000</text>
+<line x1="456.0" y1="26.0" x2="456.0" y2="354.0" stroke="#d1d9e0" stroke-width="1"/>
+<text x="456.0" y="368.0" fill="#59636e" text-anchor="middle" font-size="11" font-weight="400">4,000</text>
+<line x1="534.0" y1="26.0" x2="534.0" y2="354.0" stroke="#d1d9e0" stroke-width="1"/>
+<text x="534.0" y="368.0" fill="#59636e" text-anchor="middle" font-size="11" font-weight="400">6,000</text>
+<line x1="612.0" y1="26.0" x2="612.0" y2="354.0" stroke="#d1d9e0" stroke-width="1"/>
+<text x="612.0" y="368.0" fill="#59636e" text-anchor="middle" font-size="11" font-weight="400">8,000</text>
+<line x1="690.0" y1="26.0" x2="690.0" y2="354.0" stroke="#d1d9e0" stroke-width="1"/>
+<text x="690.0" y="368.0" fill="#59636e" text-anchor="middle" font-size="11" font-weight="400">10,000</text>
+<text x="290.0" y="50.0" fill="#1f2328" text-anchor="end" font-size="12" font-weight="400">#21 Docs to the wiki, links to WoggleSL, te…</text>
+<path d="M300.0,34.0 h1.2 a1.1505,1.1505 0 0 1 1.1505,1.1505 v7.7 a1.1505,1.1505 0 0 1 -1.1505,1.1505 h-1.2 z" fill="#257de0"><title>#21 Docs to the wiki, links to WoggleSL, te… · Added: 59</title></path>
+<text x="308.3" y="42.0" fill="#59636e" text-anchor="start" font-size="11" font-weight="400">59</text>
+<path d="M300.0,46.0 h330.7 a4,4 0 0 1 4,4 v2.0 a4,4 0 0 1 -4,4 h-330.7 z" fill="#f47230"><title>#21 Docs to the wiki, links to WoggleSL, te… · Removed: 8,581</title></path>
+<text x="640.7" y="54.0" fill="#59636e" text-anchor="start" font-size="11" font-weight="400">8,581</text>
+<text x="290.0" y="82.0" fill="#1f2328" text-anchor="end" font-size="12" font-weight="400">Woggle-dokumentasjon, moderatorkoordine…</text>
+<path d="M300.0,66.0 h109.3 a4,4 0 0 1 4,4 v2.0 a4,4 0 0 1 -4,4 h-109.3 z" fill="#257de0"><title>Woggle-dokumentasjon, moderatorkoordine… · Added: 2,904</title></path>
+<text x="419.3" y="74.0" fill="#59636e" text-anchor="start" font-size="11" font-weight="400">2,904</text>
+<path d="M300.0,78.0 h60.5 a4,4 0 0 1 4,4 v2.0 a4,4 0 0 1 -4,4 h-60.5 z" fill="#f47230"><title>Woggle-dokumentasjon, moderatorkoordine… · Removed: 1,654</title></path>
+<text x="370.5" y="86.0" fill="#59636e" text-anchor="start" font-size="11" font-weight="400">1,654</text>
+<text x="290.0" y="114.0" fill="#1f2328" text-anchor="end" font-size="12" font-weight="400">#103 Settings regrouped into seven tabs with…</text>
+<path d="M300.0,98.0 h117.8 a4,4 0 0 1 4,4 v2.0 a4,4 0 0 1 -4,4 h-117.8 z" fill="#257de0"><title>#103 Settings regrouped into seven tabs with… · Added: 3,124</title></path>
+<text x="427.8" y="106.0" fill="#59636e" text-anchor="start" font-size="11" font-weight="400">3,124</text>
+<path d="M300.0,110.0 h51.3 a4,4 0 0 1 4,4 v2.0 a4,4 0 0 1 -4,4 h-51.3 z" fill="#f47230"><title>#103 Settings regrouped into seven tabs with… · Removed: 1,417</title></path>
+<text x="361.3" y="118.0" fill="#59636e" text-anchor="start" font-size="11" font-weight="400">1,417</text>
+<text x="290.0" y="146.0" fill="#1f2328" text-anchor="end" font-size="12" font-weight="400">Chatlogger, ny Woggle-logo og ikoner, i…</text>
+<path d="M300.0,130.0 h138.5 a4,4 0 0 1 4,4 v2.0 a4,4 0 0 1 -4,4 h-138.5 z" fill="#257de0"><title>Chatlogger, ny Woggle-logo og ikoner, i… · Added: 3,655</title></path>
+<text x="448.5" y="138.0" fill="#59636e" text-anchor="start" font-size="11" font-weight="400">3,655</text>
+<path d="M300.0,142.0 h2.8 a2.769,2.769 0 0 1 2.769,2.769 v4.5 a2.769,2.769 0 0 1 -2.769,2.769 h-2.8 z" fill="#f47230"><title>Chatlogger, ny Woggle-logo og ikoner, i… · Removed: 142</title></path>
+<text x="311.5" y="150.0" fill="#59636e" text-anchor="start" font-size="11" font-weight="400">142</text>
+<text x="290.0" y="178.0" fill="#1f2328" text-anchor="end" font-size="12" font-weight="400">Moderasjonsflagg med listeredigering, o…</text>
+<path d="M300.0,162.0 h96.9 a4,4 0 0 1 4,4 v2.0 a4,4 0 0 1 -4,4 h-96.9 z" fill="#257de0"><title>Moderasjonsflagg med listeredigering, o… · Added: 2,587</title></path>
+<text x="406.9" y="170.0" fill="#59636e" text-anchor="start" font-size="11" font-weight="400">2,587</text>
+<path d="M300.0,174.0 h37.0 a4,4 0 0 1 4,4 v2.0 a4,4 0 0 1 -4,4 h-37.0 z" fill="#f47230"><title>Moderasjonsflagg med listeredigering, o… · Removed: 1,052</title></path>
+<text x="347.0" y="182.0" fill="#59636e" text-anchor="start" font-size="11" font-weight="400">1,052</text>
+<text x="290.0" y="210.0" fill="#1f2328" text-anchor="end" font-size="12" font-weight="400">First version on Halloy 2026.10</text>
+<path d="M300.0,194.0 h107.5 a4,4 0 0 1 4,4 v2.0 a4,4 0 0 1 -4,4 h-107.5 z" fill="#257de0"><title>First version on Halloy 2026.10 · Added: 2,859</title></path>
+<text x="417.5" y="202.0" fill="#59636e" text-anchor="start" font-size="11" font-weight="400">2,859</text>
+<path d="M300.0,206.0 h22.4 a4,4 0 0 1 4,4 v2.0 a4,4 0 0 1 -4,4 h-22.4 z" fill="#f47230"><title>First version on Halloy 2026.10 · Removed: 677</title></path>
+<text x="332.4" y="214.0" fill="#59636e" text-anchor="start" font-size="11" font-weight="400">677</text>
+<text x="290.0" y="242.0" fill="#1f2328" text-anchor="end" font-size="12" font-weight="400">Flere flagg per melding med alvorlighet…</text>
+<path d="M300.0,226.0 h98.8 a4,4 0 0 1 4,4 v2.0 a4,4 0 0 1 -4,4 h-98.8 z" fill="#257de0"><title>Flere flagg per melding med alvorlighet… · Added: 2,635</title></path>
+<text x="408.8" y="234.0" fill="#59636e" text-anchor="start" font-size="11" font-weight="400">2,635</text>
+<path d="M300.0,238.0 h7.7 a4,4 0 0 1 4,4 v2.0 a4,4 0 0 1 -4,4 h-7.7 z" fill="#f47230"><title>Flere flagg per melding med alvorlighet… · Removed: 301</title></path>
+<text x="317.7" y="246.0" fill="#59636e" text-anchor="start" font-size="11" font-weight="400">301</text>
+<text x="290.0" y="274.0" fill="#1f2328" text-anchor="end" font-size="12" font-weight="400">#101 Add a built-in screenshot mode and a wi…</text>
+<path d="M300.0,258.0 h58.8 a4,4 0 0 1 4,4 v2.0 a4,4 0 0 1 -4,4 h-58.8 z" fill="#257de0"><title>#101 Add a built-in screenshot mode and a wi… · Added: 1,609</title></path>
+<text x="368.8" y="266.0" fill="#59636e" text-anchor="start" font-size="11" font-weight="400">1,609</text>
+<path d="M300.0,270.0 h0.0 a0.039,0.039 0 0 1 0.039,0.039 v9.9 a0.039,0.039 0 0 1 -0.039,0.039 h-0.0 z" fill="#f47230"><title>#101 Add a built-in screenshot mode and a wi… · Removed: 2</title></path>
+<text x="306.1" y="278.0" fill="#59636e" text-anchor="start" font-size="11" font-weight="400">2</text>
+<text x="290.0" y="306.0" fill="#1f2328" text-anchor="end" font-size="12" font-weight="400">#87 Add CI checks and fix clippy warnings</text>
+<path d="M300.0,290.0 h40.1 a4,4 0 0 1 4,4 v2.0 a4,4 0 0 1 -4,4 h-40.1 z" fill="#257de0"><title>#87 Add CI checks and fix clippy warnings · Added: 1,132</title></path>
+<text x="350.1" y="298.0" fill="#59636e" text-anchor="start" font-size="11" font-weight="400">1,132</text>
+<path d="M300.0,302.0 h10.5 a4,4 0 0 1 4,4 v2.0 a4,4 0 0 1 -4,4 h-10.5 z" fill="#f47230"><title>#87 Add CI checks and fix clippy warnings · Removed: 372</title></path>
+<text x="320.5" y="310.0" fill="#59636e" text-anchor="start" font-size="11" font-weight="400">372</text>
+<text x="290.0" y="338.0" fill="#1f2328" text-anchor="end" font-size="12" font-weight="400">#100 Foundations: themes, widgets, icons, sh…</text>
+<path d="M300.0,322.0 h43.9 a4,4 0 0 1 4,4 v2.0 a4,4 0 0 1 -4,4 h-43.9 z" fill="#257de0"><title>#100 Foundations: themes, widgets, icons, sh… · Added: 1,227</title></path>
+<text x="353.9" y="330.0" fill="#59636e" text-anchor="start" font-size="11" font-weight="400">1,227</text>
+<path d="M300.0,334.0 h2.8 a2.769,2.769 0 0 1 2.769,2.769 v4.5 a2.769,2.769 0 0 1 -2.769,2.769 h-2.8 z" fill="#f47230"><title>#100 Foundations: themes, widgets, icons, sh… · Removed: 142</title></path>
+<text x="311.5" y="342.0" fill="#59636e" text-anchor="start" font-size="11" font-weight="400">142</text>
+<line x1="300.0" y1="26.0" x2="300.0" y2="354.0" stroke="#59636e" stroke-width="1"/>
+</svg>
