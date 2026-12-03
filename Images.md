@@ -3,7 +3,7 @@ Every picture in this wiki, where it is used and what keeps it current. This pag
 
 To use a picture on a page: `![Description](images/file.png)`. To add a new one, upload it in the page editor (drag it into the text box), or add a screenshot scene in `tools/wiki-scenes.toml` so it stays up to date.
 
-**39 pictures** · 14 retaken automatically · 3 not used
+**51 pictures** · 14 retaken automatically · 15 not used
 
 ## Screenshots and banners
 
@@ -63,3 +63,20 @@ To use a picture on a page: `![Description](images/file.png)`. To add a new one,
 | <img src="images/unread-indicators/fontawesome-dot-circled.svg" width="24" alt="fontawesome-dot-circled.svg"> | `images/unread-indicators/fontawesome-dot-circled.svg` | [Sidebar](Sidebar) + 3 translated | By hand |
 | <img src="images/unread-indicators/fontawesome-lightbulb.svg" width="24" alt="fontawesome-lightbulb.svg"> | `images/unread-indicators/fontawesome-lightbulb.svg` | [Sidebar](Sidebar) + 3 translated | By hand |
 | <img src="images/unread-indicators/fontawesome-star.svg" width="24" alt="fontawesome-star.svg"> | `images/unread-indicators/fontawesome-star.svg` | [Sidebar](Sidebar) + 3 translated | By hand |
+
+## images/stats
+
+| Preview | File | Used on | Kept up to date |
+|---|---|---|---|
+| <img src="images/stats/areas-dark.svg" width="24" alt="areas-dark.svg"> | `images/stats/areas-dark.svg` | **Not used** | By hand |
+| <img src="images/stats/areas-light.svg" width="24" alt="areas-light.svg"> | `images/stats/areas-light.svg` | **Not used** | By hand |
+| <img src="images/stats/biggest-dark.svg" width="24" alt="biggest-dark.svg"> | `images/stats/biggest-dark.svg` | **Not used** | By hand |
+| <img src="images/stats/biggest-light.svg" width="24" alt="biggest-light.svg"> | `images/stats/biggest-light.svg` | **Not used** | By hand |
+| <img src="images/stats/contributors-dark.svg" width="24" alt="contributors-dark.svg"> | `images/stats/contributors-dark.svg` | **Not used** | By hand |
+| <img src="images/stats/contributors-light.svg" width="24" alt="contributors-light.svg"> | `images/stats/contributors-light.svg` | **Not used** | By hand |
+| <img src="images/stats/growth-dark.svg" width="24" alt="growth-dark.svg"> | `images/stats/growth-dark.svg` | **Not used** | By hand |
+| <img src="images/stats/growth-light.svg" width="24" alt="growth-light.svg"> | `images/stats/growth-light.svg` | **Not used** | By hand |
+| <img src="images/stats/languages-dark.svg" width="24" alt="languages-dark.svg"> | `images/stats/languages-dark.svg` | **Not used** | By hand |
+| <img src="images/stats/languages-light.svg" width="24" alt="languages-light.svg"> | `images/stats/languages-light.svg` | **Not used** | By hand |
+| <img src="images/stats/share-dark.svg" width="24" alt="share-dark.svg"> | `images/stats/share-dark.svg` | **Not used** | By hand |
+| <img src="images/stats/share-light.svg" width="24" alt="share-light.svg"> | `images/stats/share-light.svg` | **Not used** | By hand |
