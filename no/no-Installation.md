@@ -33,7 +33,7 @@ Byggescriptet kjører et release-bygg med begrenset minnebruk. `cargo build --re
 
 ## Hvor konfigurasjonen ligger
 
-Woggle bruker Halloys konfigurasjonsformat. Fra v1.2.0 er konfigurasjonsfilen `config.toml` i Woggles egen mappe:
+Woggle bruker Halloys konfigurasjonsformat. Fra v2.0.0 er konfigurasjonsfilen `config.toml` i Woggles egen mappe:
 
 * Linux: `$XDG_CONFIG_HOME/woggle` eller `~/.config/woggle`
 * Windows: `%AppData%\woggle`

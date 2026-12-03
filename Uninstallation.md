@@ -7,7 +7,7 @@
 
 ## Remove data
 
-From v1.2.0 Woggle keeps everything in its own `woggle` folders, so deleting them doesn't touch Halloy. v1.1.0 and older shared the `halloy` folders with Halloy: if you also use Halloy, only delete the files that belong to Woggle there.
+From v2.0.0 Woggle keeps everything in its own `woggle` folders, so deleting them doesn't touch Halloy. v1.1.0 and older shared the `halloy` folders with Halloy: if you also use Halloy, only delete the files that belong to Woggle there.
 
 ### History, logs and other state data
 

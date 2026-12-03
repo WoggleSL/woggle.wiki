@@ -31,7 +31,7 @@ The build script runs a memory-capped release build. `cargo build --release` als
 
 ## Configuration location
 
-Woggle uses Halloy's configuration format. From v1.2.0 the config file is `config.toml` in Woggle's own folder:
+Woggle uses Halloy's configuration format. From v2.0.0 the config file is `config.toml` in Woggle's own folder:
 
 * Linux: `$XDG_CONFIG_HOME/woggle` or `~/.config/woggle`
 * Windows: `%AppData%\woggle`

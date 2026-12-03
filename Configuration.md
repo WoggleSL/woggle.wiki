@@ -1,7 +1,7 @@
 # Configuration
 
 > [!NOTE]
-> Woggle uses Halloy's configuration format, so the configuration reference pages on this site come from Halloy and still apply. From v1.2.0 Woggle has its own `woggle` folders, listed below. On first start it copies anything missing from the old `halloy` folders, once, and leaves them alone after that. v1.1.0 and older use the `halloy` folders.
+> Woggle uses Halloy's configuration format, so the configuration reference pages on this site come from Halloy and still apply. From v2.0.0 Woggle has its own `woggle` folders, listed below. On first start it copies anything missing from the old `halloy` folders, once, and leaves them alone after that. v1.1.0 and older use the `halloy` folders.
 
 Woggle uses a TOML file for configuration called `config.toml`.  The specification for the configuration file format ([TOML](https://toml.io/)) can be found at [https://toml.io/](https://toml.io/).
 

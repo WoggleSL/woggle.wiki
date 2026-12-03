@@ -8,7 +8,7 @@ Ord- og frasebaserte lister som Woggle bruker for å flagge meldinger i ScoutLin
 - Filene heter `<category>-<lang>.txt`. Kategorier: `swear`, `slur`, `sexual`, `dating`, `grooming`, `personal`. Språk: `no`, `da`, `sv`, `en`.
 - Listene holdes sortert og uten duplikater av en GitHub Action ved push til `main`.
 - Woggle leser også `<config dir>/flags/<samme filnavn>` på din egen maskin og legger de oppføringene oppå de delte listene.
-- `allow.txt` inneholder uskyldige ord som har en listet delstreng i seg (for eksempel `scunthorpe`, `assist`, `grass`). Ord her flagges aldri. En `flags/allow.txt` i din egen konfigurasjonsmappe legges til den innebygde listen (fra v1.2.0; eldre versjoner erstattet den).
+- `allow.txt` inneholder uskyldige ord som har en listet delstreng i seg (for eksempel `scunthorpe`, `assist`, `grass`). Ord her flagges aldri. En `flags/allow.txt` i din egen konfigurasjonsmappe legges til den innebygde listen (fra v2.0.0; eldre versjoner erstattet den).
   En linje med flere ord er en tillatt frase: et flagg som ligger helt inni den droppes, mens samme ord andre steder fortsatt flagges. Alle lister gjelder for alle meldinger, og slik holdes ord som er uskyldige på et annet språk rene, for eksempel `fan of` (engelsk) eller `klockan sex` (svensk «klokka seks»).
 
 Oppføringer kan ende med ` # betydning`, en kort engelsk forklaring til moderatorene.

@@ -3,7 +3,7 @@
 Den här sidan är en översättning. Hjälp till att förbättra den: [redigera på GitHub](https://github.com/WoggleSL/woggle/wiki/sv-Configuration)
 
 > [!NOTE]
-> Woggle använder Halloys konfigurationsformat, så referenssidorna för konfiguration här på wikin kommer från Halloy och gäller fortfarande. Från v1.2.0 har Woggle egna `woggle`-mappar, som listas nedan. Vid första starten kopieras det som saknas från de gamla `halloy`-mapparna, en gång, och sedan rör Woggle dem inte. v1.1.0 och äldre använder `halloy`-mapparna.
+> Woggle använder Halloys konfigurationsformat, så referenssidorna för konfiguration här på wikin kommer från Halloy och gäller fortfarande. Från v2.0.0 har Woggle egna `woggle`-mappar, som listas nedan. Vid första starten kopieras det som saknas från de gamla `halloy`-mapparna, en gång, och sedan rör Woggle dem inte. v1.1.0 och äldre använder `halloy`-mapparna.
 
 Woggle använder en TOML-fil som heter `config.toml` för konfiguration. Specifikationen för filformatet ([TOML](https://toml.io/)) finns på [https://toml.io/](https://toml.io/).
 

@@ -9,7 +9,7 @@ Denne side er en oversættelse. Hjælp med at forbedre den: [rediger på GitHub]
 
 ## Fjern data
 
-Fra v1.2.0 har Woggle alt i sine egne `woggle`-mapper, så at slette dem rører ikke Halloy. v1.1.0 og ældre delte `halloy`-mapperne med Halloy: bruger du også Halloy, så slet kun de filer, der hører til Woggle dér.
+Fra v2.0.0 har Woggle alt i sine egne `woggle`-mapper, så at slette dem rører ikke Halloy. v1.1.0 og ældre delte `halloy`-mapperne med Halloy: bruger du også Halloy, så slet kun de filer, der hører til Woggle dér.
 
 ### Historik, logs og andre tilstandsdata
 

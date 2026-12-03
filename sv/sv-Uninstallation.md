@@ -9,7 +9,7 @@ Den här sidan är en översättning. Hjälp till att förbättra den: [redigera
 
 ## Ta bort data
 
-Från v1.2.0 har Woggle allt i egna `woggle`-mappar, så att radera dem rör inte Halloy. v1.1.0 och äldre delade `halloy`-mapparna med Halloy: om du också använder Halloy, radera bara de filer som hör till Woggle där.
+Från v2.0.0 har Woggle allt i egna `woggle`-mappar, så att radera dem rör inte Halloy. v1.1.0 och äldre delade `halloy`-mapparna med Halloy: om du också använder Halloy, radera bara de filer som hör till Woggle där.
 
 ### Historik, loggar och annan tillståndsdata
 

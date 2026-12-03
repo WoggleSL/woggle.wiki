@@ -3,7 +3,7 @@
 Denne siden er en oversettelse. Hjelp til å forbedre den: [rediger på GitHub](https://github.com/WoggleSL/woggle/wiki/no-Configuration)
 
 > [!NOTE]
-> Woggle bruker Halloys konfigurasjonsformat, så referansesidene for konfigurasjon her på wikien kommer fra Halloy og gjelder fortsatt. Fra v1.2.0 har Woggle egne `woggle`-mapper, listet under. Ved første oppstart kopieres det som mangler fra de gamle `halloy`-mappene, én gang, og etter det rører Woggle dem ikke. v1.1.0 og eldre bruker `halloy`-mappene.
+> Woggle bruker Halloys konfigurasjonsformat, så referansesidene for konfigurasjon her på wikien kommer fra Halloy og gjelder fortsatt. Fra v2.0.0 har Woggle egne `woggle`-mapper, listet under. Ved første oppstart kopieres det som mangler fra de gamle `halloy`-mappene, én gang, og etter det rører Woggle dem ikke. v1.1.0 og eldre bruker `halloy`-mappene.
 
 Woggle bruker en TOML-fil som heter `config.toml` til konfigurasjon. Spesifikasjonen for filformatet ([TOML](https://toml.io/)) finner du på [https://toml.io/](https://toml.io/).
 
