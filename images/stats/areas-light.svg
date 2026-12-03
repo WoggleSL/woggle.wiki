@@ -26,8 +26,8 @@
 <path d="M200.0,78.0 h363.1 a4,4 0 0 1 4,4 v2.0 a4,4 0 0 1 -4,4 h-363.1 z" fill="#f47230"><title>docs · Removed: 5,993</title></path>
 <text x="573.1" y="86.0" fill="#59636e" text-anchor="start" font-size="11" font-weight="400">5,993</text>
 <text x="190.0" y="114.0" fill="#1f2328" text-anchor="end" font-size="12" font-weight="400">src/modal</text>
-<path d="M200.0,98.0 h243.9 a4,4 0 0 1 4,4 v2.0 a4,4 0 0 1 -4,4 h-243.9 z" fill="#257de0"><title>src/modal · Added: 4,048</title></path>
-<text x="453.9" y="106.0" fill="#59636e" text-anchor="start" font-size="11" font-weight="400">4,048</text>
+<path d="M200.0,98.0 h244.6 a4,4 0 0 1 4,4 v2.0 a4,4 0 0 1 -4,4 h-244.6 z" fill="#257de0"><title>src/modal · Added: 4,059</title></path>
+<text x="454.6" y="106.0" fill="#59636e" text-anchor="start" font-size="11" font-weight="400">4,059</text>
 <path d="M200.0,110.0 h0.2 a0.245,0.245 0 0 1 0.245,0.245 v9.5 a0.245,0.245 0 0 1 -0.245,0.245 h-0.2 z" fill="#f47230"><title>src/modal · Removed: 8</title></path>
 <text x="206.5" y="118.0" fill="#59636e" text-anchor="start" font-size="11" font-weight="400">8</text>
 <text x="190.0" y="146.0" fill="#1f2328" text-anchor="end" font-size="12" font-weight="400">.github</text>
@@ -49,8 +49,8 @@
 <text x="314.9" y="234.0" fill="#59636e" text-anchor="start" font-size="11" font-weight="400">1,778</text>
 <text x="206.0" y="246.0" fill="#59636e" text-anchor="start" font-size="11" font-weight="400">0</text>
 <text x="190.0" y="274.0" fill="#1f2328" text-anchor="end" font-size="12" font-weight="400">(repository root)</text>
-<path d="M200.0,258.0 h15.7 a4,4 0 0 1 4,4 v2.0 a4,4 0 0 1 -4,4 h-15.7 z" fill="#257de0"><title>(repository root) · Added: 321</title></path>
-<text x="225.7" y="266.0" fill="#59636e" text-anchor="start" font-size="11" font-weight="400">321</text>
+<path d="M200.0,258.0 h16.1 a4,4 0 0 1 4,4 v2.0 a4,4 0 0 1 -4,4 h-16.1 z" fill="#257de0"><title>(repository root) · Added: 328</title></path>
+<text x="226.1" y="266.0" fill="#59636e" text-anchor="start" font-size="11" font-weight="400">328</text>
 <path d="M200.0,270.0 h65.9 a4,4 0 0 1 4,4 v2.0 a4,4 0 0 1 -4,4 h-65.9 z" fill="#f47230"><title>(repository root) · Removed: 1,141</title></path>
 <text x="275.9" y="278.0" fill="#59636e" text-anchor="start" font-size="11" font-weight="400">1,141</text>
 <text x="190.0" y="306.0" fill="#1f2328" text-anchor="end" font-size="12" font-weight="400">src/buffer</text>
