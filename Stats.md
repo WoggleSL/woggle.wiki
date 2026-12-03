@@ -2,27 +2,27 @@
 
 Compared with [Halloy 2026.10](https://github.com/squidowl/halloy/tree/2026.10). Counts are non-empty lines. This page is updated automatically on every push to `main`.
 
-Updated 2026-12-03 14:44 UTC, commit `33c1433`.
+Updated 2026-12-03 14:52 UTC, commit `1eb4df3`.
 
-**21.4 %** of Woggle's lines were written for Woggle · **26,316** lines added and **8,331** removed compared with Halloy · **325** files changed (152 new) · **80** commits
+**21.3 %** of Woggle's lines were written for Woggle · **26,232** lines added and **8,331** removed compared with Halloy · **324** files changed (151 new) · **81** commits
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/share-dark.svg?v=654a4026"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/share-light.svg?v=654a4026" alt="96,691 lines are Halloy's original code, 26,316 were written for Woggle" width="760"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/share-dark.svg?v=a7527f83"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/share-light.svg?v=a7527f83" alt="96,691 lines are Halloy's original code, 26,232 were written for Woggle" width="760"></picture>
 
 ## Halloy and Woggle by language
 
-**Rust:** 96,265 lines in Halloy, 114,602 in Woggle (+19.0 %). The other languages:
+**Rust:** 96,265 lines in Halloy, 114,600 in Woggle (+19.0 %). The other languages:
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/languages-dark.svg?v=a6242a04"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/languages-light.svg?v=a6242a04" alt="Lines per language in Halloy and Woggle" width="760"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/languages-dark.svg?v=424917d2"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/languages-light.svg?v=424917d2" alt="Lines per language in Halloy and Woggle" width="760"></picture>
 
 | | Halloy | Woggle | Change |
 |---|---:|---:|---:|
-| **All counted lines** | 105,022 | 123,007 | +17.1 % |
-| **Rust** | 96,265 | 114,602 | +19.0 % |
+| **All counted lines** | 105,022 | 122,923 | +17.0 % |
+| **Rust** | 96,265 | 114,600 | +19.0 % |
 | Markdown | 7,085 | 247 | -96.5 % |
 | Python | 0 | 2,340 | new |
 | SVG | 139 | 287 | +106.5 % |
 | Shell | 339 | 335 | -1.2 % |
-| TOML | 474 | 1,767 | +272.8 % |
+| TOML | 474 | 1,685 | +255.5 % |
 | Text (flag lists etc.) | 29 | 1,953 | +6634.5 % |
 | YAML | 691 | 1,476 | +113.6 % |
 
@@ -30,17 +30,17 @@ Updated 2026-12-03 14:44 UTC, commit `33c1433`.
 
 Who wrote the lines that are in Woggle today (`git blame`). Lines that are still exactly Halloy's are not counted here: that is **96,691** lines by the Halloy authors. *Added* and *removed* count every change in every commit, including lines that were changed again later.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/contributors-dark.svg?v=e9210894"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/contributors-light.svg?v=e9210894" alt="Lines in Woggle today by contributor" width="760"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/contributors-dark.svg?v=3b32613f"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/contributors-light.svg?v=3b32613f" alt="Lines in Woggle today by contributor" width="760"></picture>
 
 | Contributor | Lines in Woggle today | Commits | Added | Removed |
 |---|---:|---:|---:|---:|
-| R3d (@R3disme) | 26,288 | 74 | 33,608 | 16,650 |
+| R3d (@R3disme) | 26,204 | 75 | 33,622 | 16,754 |
 | github-actions[bot] | 25 | 4 | 29 | 32 |
 | dependabot[bot] | 3 | 2 | 3 | 3 |
 
 ## Growth
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/growth-dark.svg?v=a4782b01"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/growth-light.svg?v=a4782b01" alt="Lines added and removed over time" width="760"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/growth-dark.svg?v=ad1158d4"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/growth-light.svg?v=ad1158d4" alt="Lines added and removed over time" width="760"></picture>
 
 ## Biggest changes
 
@@ -61,7 +61,7 @@ Who wrote the lines that are in Woggle today (`git blame`). Lines that are still
 
 ## Most changed parts of the code
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/areas-dark.svg?v=9b93a10f"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/areas-light.svg?v=9b93a10f" alt="Most changed parts of the code" width="760"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/areas-dark.svg?v=a0157a95"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/areas-light.svg?v=a0157a95" alt="Most changed parts of the code" width="760"></picture>
 
 | Part | Added | Removed |
 |---|---:|---:|
@@ -71,8 +71,8 @@ Who wrote the lines that are in Woggle today (`git blame`). Lines that are still
 | `.github` | 2,384 | 691 |
 | `data/src/config` | 1,971 | 34 |
 | `flags` | 1,921 | 0 |
-| `tools` | 1,794 | 0 |
 | `src/buffer` | 1,695 | 83 |
+| `tools` | 1,712 | 0 |
 | `(repository root)` | 328 | 1,141 |
 | `src/screen` | 1,019 | 104 |
 
