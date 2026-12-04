@@ -34,4 +34,4 @@ IRC-kjernen, pane-oppsettet, temaene og konfigurasjonsformatet kommer fra Halloy
 | **[Installasjon](no-Installation)**<br>Få Woggle på Linux eller Windows | **[Kom i gang](no-Getting-Started)**<br>Første tilkobling og ScoutLink-panelet |
 | **[Funksjoner](no-Features)**<br>Alt Woggle legger til i Halloy | **[Vinduer og menyer](no-Windows-and-Menus)**<br>Alle vinduer, med skjermbilder |
 | **[Hurtigtaster](no-Keybinds)**<br>Tastatursnarveier | **[Flaggelister](no-Flag-Lists)**<br>Hvordan flaggede meldinger fungerer og hvordan du legger til ord |
-| **[Konfigurasjon](no-Configuration)**<br>Konfigurasjonsfilen, del for del | **[Stats](Stats)** (engelsk)<br>Hvor mye Woggle legger til i Halloy, oppdateres ved hver push |
+| **[Konfigurasjon](no-Configuration)**<br>Konfigurasjonsfilen, del for del | **[Statistikk](no-Stats)**<br>Hvor mye Woggle legger til i Halloy, oppdateres ved hver push |

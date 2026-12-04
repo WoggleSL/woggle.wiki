@@ -1,4 +1,4 @@
-[English](da-Home) · [Norsk](no-Home) · [Dansk](da-Home) · [Svenska](sv-Home)
+[English](Home) · [Norsk](no-Home) · [Dansk](da-Home) · [Svenska](sv-Home)
 
 <img src="images/woggle-banner.png" alt="Woggle" width="240">
 
@@ -10,7 +10,7 @@
 - [Vinduer og menuer](da-Windows-and-Menus)
 - [Genveje](da-Keybinds)
 - [Flaglister](da-Flag-Lists)
-- [Stats](Stats) (engelsk)
+- [Statistik](da-Stats)
 - [Om Halloy](da-About-Halloy)
 
 **Kom i gang**
