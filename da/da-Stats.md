@@ -4,23 +4,23 @@ Denne side er en oversættelse og laves automatisk. Hjælp med at forbedre tekst
 
 Sammenlignet med [Halloy 2026.10](https://github.com/squidowl/halloy/tree/2026.10). Tallene er linjer, der ikke er tomme. Siden opdateres automatisk ved hvert push til `main`.
 
-Opdateret 2026-12-04 11:30 UTC, commit `ed765e3`.
+Opdateret 2026-12-04 11:30 UTC, commit `4364c72`.
 
-**21,5 %** af linjerne i Woggle er skrevet til Woggle · **26.483** linjer tilføjet og **8.331** fjernet i forhold til Halloy · **324** filer ændret (151 nye) · **86** commits
+**21,5 %** af linjerne i Woggle er skrevet til Woggle · **26.517** linjer tilføjet og **8.331** fjernet i forhold til Halloy · **324** filer ændret (151 nye) · **87** commits
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/share-dark.svg?v=15a553e6"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/share-light.svg?v=15a553e6" alt="96.691 linjer er Halloys oprindelige kode, 26.483 er skrevet til Woggle" width="760"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/share-dark.svg?v=d27d3fc7"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/share-light.svg?v=d27d3fc7" alt="96.691 linjer er Halloys oprindelige kode, 26.517 er skrevet til Woggle" width="760"></picture>
 
 ## Halloy og Woggle efter sprog
 
 **Rust:** 96.265 linjer i Halloy, 114.641 i Woggle (+19,1 %). De andre sprog:
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/languages-dark.svg?v=31c95d74"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/languages-light.svg?v=31c95d74" alt="Linjer pr. sprog i Halloy og Woggle" width="760"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/languages-dark.svg?v=8147aa4f"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/languages-light.svg?v=8147aa4f" alt="Linjer pr. sprog i Halloy og Woggle" width="760"></picture>
 
 | | Halloy | Woggle | Ændring |
 |---|---:|---:|---:|
-| **Alle talte linjer** | 105.022 | 123.174 | +17,3 % |
+| **Alle talte linjer** | 105.022 | 123.208 | +17,3 % |
 | **Rust** | 96.265 | 114.641 | +19,1 % |
-| Markdown | 7.085 | 247 | -96,5 % |
+| Markdown | 7.085 | 281 | -96,0 % |
 | Python | 0 | 2.519 | ny |
 | SVG | 139 | 287 | +106,5 % |
 | Shell | 339 | 335 | -1,2 % |
@@ -32,17 +32,17 @@ Opdateret 2026-12-04 11:30 UTC, commit `ed765e3`.
 
 Hvem der skrev de linjer, der er i Woggle i dag (`git blame`). Linjer, der stadig er præcis som i Halloy, tælles ikke med her: det er **96.691** linjer fra Halloy-forfatterne. *Tilføjet* og *fjernet* tæller hver ændring i hver commit, også linjer, der senere blev ændret igen.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/contributors-dark.svg?v=4a2a3de6"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/contributors-light.svg?v=4a2a3de6" alt="Linjer i Woggle i dag pr. bidragyder" width="760"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/contributors-dark.svg?v=50a2065c"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/contributors-light.svg?v=50a2065c" alt="Linjer i Woggle i dag pr. bidragyder" width="760"></picture>
 
 | Bidragyder | Linjer i Woggle i dag | Commits | Tilføjet | Fjernet |
 |---|---:|---:|---:|---:|
-| R3d (@R3disme) | 26.455 | 80 | 34.013 | 16.881 |
+| R3d (@R3disme) | 26.489 | 81 | 34.064 | 16.886 |
 | github-actions[bot] | 25 | 4 | 29 | 32 |
 | dependabot[bot] | 3 | 2 | 3 | 3 |
 
 ## Vækst
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/growth-dark.svg?v=d7326884"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/growth-light.svg?v=d7326884" alt="Linjer tilføjet og fjernet over tid" width="760"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/growth-dark.svg?v=1200dd5e"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/growth-light.svg?v=1200dd5e" alt="Linjer tilføjet og fjernet over tid" width="760"></picture>
 
 ## Største ændringer
 
@@ -63,7 +63,7 @@ Hvem der skrev de linjer, der er i Woggle i dag (`git blame`). Linjer, der stadi
 
 ## Mest ændrede dele af koden
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/areas-dark.svg?v=cabbdbaa"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/areas-light.svg?v=cabbdbaa" alt="Mest ændrede dele af koden" width="760"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/areas-dark.svg?v=df7ae420"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/areas-light.svg?v=df7ae420" alt="Mest ændrede dele af koden" width="760"></picture>
 
 | Del | Tilføjet | Fjernet |
 |---|---:|---:|
@@ -75,7 +75,7 @@ Hvem der skrev de linjer, der er i Woggle i dag (`git blame`). Linjer, der stadi
 | `flags` | 1.921 | 0 |
 | `tools` | 1.891 | 0 |
 | `src/buffer` | 1.720 | 83 |
-| `(roden af repoet)` | 332 | 1.141 |
+| `(roden af repoet)` | 366 | 1.141 |
 | `src/screen` | 1.019 | 104 |
 
 ## Mest ændrede filer
@@ -84,8 +84,8 @@ Hvem der skrev de linjer, der er i Woggle i dag (`git blame`). Linjer, der stadi
 |---|---:|---:|
 | `data/src/config/scoutlink.rs` | 1.806 | 0 |
 | `docs/configuration/buffer.md` | 0 | 1.342 |
+| `CHANGELOG.md` | 89 | 1.049 |
 | `data/src/woggle_mod.rs` | 1.106 | 0 |
-| `CHANGELOG.md` | 55 | 1.049 |
 | `data/src/client.rs` | 1.042 | 19 |
 | `data/src/flags.rs` | 1.030 | 0 |
 | `docs/configuration/servers.md` | 0 | 958 |

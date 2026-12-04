@@ -4,23 +4,23 @@ Den här sidan är en översättning och skapas automatiskt. Hjälp till att fö
 
 Jämfört med [Halloy 2026.10](https://github.com/squidowl/halloy/tree/2026.10). Siffrorna är rader som inte är tomma. Sidan uppdateras automatiskt vid varje push till `main`.
 
-Uppdaterad 2026-12-04 11:30 UTC, commit `ed765e3`.
+Uppdaterad 2026-12-04 11:30 UTC, commit `4364c72`.
 
-**21,5 %** av raderna i Woggle är skrivna för Woggle · **26 483** rader tillagda och **8 331** borttagna jämfört med Halloy · **324** filer ändrade (151 nya) · **86** commits
+**21,5 %** av raderna i Woggle är skrivna för Woggle · **26 517** rader tillagda och **8 331** borttagna jämfört med Halloy · **324** filer ändrade (151 nya) · **87** commits
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/share-dark.svg?v=15a553e6"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/share-light.svg?v=15a553e6" alt="96 691 rader är Halloys ursprungliga kod, 26 483 är skrivna för Woggle" width="760"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/share-dark.svg?v=d27d3fc7"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/share-light.svg?v=d27d3fc7" alt="96 691 rader är Halloys ursprungliga kod, 26 517 är skrivna för Woggle" width="760"></picture>
 
 ## Halloy och Woggle per språk
 
 **Rust:** 96 265 rader i Halloy, 114 641 i Woggle (+19,1 %). De andra språken:
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/languages-dark.svg?v=31c95d74"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/languages-light.svg?v=31c95d74" alt="Rader per språk i Halloy och Woggle" width="760"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/languages-dark.svg?v=8147aa4f"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/languages-light.svg?v=8147aa4f" alt="Rader per språk i Halloy och Woggle" width="760"></picture>
 
 | | Halloy | Woggle | Ändring |
 |---|---:|---:|---:|
-| **Alla räknade rader** | 105 022 | 123 174 | +17,3 % |
+| **Alla räknade rader** | 105 022 | 123 208 | +17,3 % |
 | **Rust** | 96 265 | 114 641 | +19,1 % |
-| Markdown | 7 085 | 247 | -96,5 % |
+| Markdown | 7 085 | 281 | -96,0 % |
 | Python | 0 | 2 519 | ny |
 | SVG | 139 | 287 | +106,5 % |
 | Shell | 339 | 335 | -1,2 % |
@@ -32,17 +32,17 @@ Uppdaterad 2026-12-04 11:30 UTC, commit `ed765e3`.
 
 Vem som skrev raderna som finns i Woggle i dag (`git blame`). Rader som fortfarande är exakt som i Halloy räknas inte här: det är **96 691** rader från Halloys författare. *Tillagda* och *borttagna* räknar varje ändring i varje commit, även rader som ändrades igen senare.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/contributors-dark.svg?v=4a2a3de6"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/contributors-light.svg?v=4a2a3de6" alt="Rader i Woggle i dag per bidragsgivare" width="760"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/contributors-dark.svg?v=50a2065c"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/contributors-light.svg?v=50a2065c" alt="Rader i Woggle i dag per bidragsgivare" width="760"></picture>
 
 | Bidragsgivare | Rader i Woggle i dag | Commits | Tillagda | Borttagna |
 |---|---:|---:|---:|---:|
-| R3d (@R3disme) | 26 455 | 80 | 34 013 | 16 881 |
+| R3d (@R3disme) | 26 489 | 81 | 34 064 | 16 886 |
 | github-actions[bot] | 25 | 4 | 29 | 32 |
 | dependabot[bot] | 3 | 2 | 3 | 3 |
 
 ## Tillväxt
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/growth-dark.svg?v=d7326884"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/growth-light.svg?v=d7326884" alt="Rader tillagda och borttagna över tid" width="760"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/growth-dark.svg?v=1200dd5e"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/growth-light.svg?v=1200dd5e" alt="Rader tillagda och borttagna över tid" width="760"></picture>
 
 ## Största ändringarna
 
@@ -63,7 +63,7 @@ Vem som skrev raderna som finns i Woggle i dag (`git blame`). Rader som fortfara
 
 ## Mest ändrade delar av koden
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/areas-dark.svg?v=cabbdbaa"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/areas-light.svg?v=cabbdbaa" alt="Mest ändrade delar av koden" width="760"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/areas-dark.svg?v=df7ae420"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/areas-light.svg?v=df7ae420" alt="Mest ändrade delar av koden" width="760"></picture>
 
 | Del | Tillagda | Borttagna |
 |---|---:|---:|
@@ -75,7 +75,7 @@ Vem som skrev raderna som finns i Woggle i dag (`git blame`). Rader som fortfara
 | `flags` | 1 921 | 0 |
 | `tools` | 1 891 | 0 |
 | `src/buffer` | 1 720 | 83 |
-| `(repots rot)` | 332 | 1 141 |
+| `(repots rot)` | 366 | 1 141 |
 | `src/screen` | 1 019 | 104 |
 
 ## Mest ändrade filer
@@ -84,8 +84,8 @@ Vem som skrev raderna som finns i Woggle i dag (`git blame`). Rader som fortfara
 |---|---:|---:|
 | `data/src/config/scoutlink.rs` | 1 806 | 0 |
 | `docs/configuration/buffer.md` | 0 | 1 342 |
+| `CHANGELOG.md` | 89 | 1 049 |
 | `data/src/woggle_mod.rs` | 1 106 | 0 |
-| `CHANGELOG.md` | 55 | 1 049 |
 | `data/src/client.rs` | 1 042 | 19 |
 | `data/src/flags.rs` | 1 030 | 0 |
 | `docs/configuration/servers.md` | 0 | 958 |

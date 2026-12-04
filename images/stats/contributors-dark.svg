@@ -10,8 +10,8 @@
 <line x1="690.0" y1="4.0" x2="690.0" y2="90.0" stroke="#30363d" stroke-width="1"/>
 <text x="690.0" y="104.0" fill="#9198a1" text-anchor="middle" font-size="11" font-weight="400">30,000</text>
 <text x="210.0" y="25.0" fill="#e6edf3" text-anchor="end" font-size="12" font-weight="400">R3d (@R3disme)</text>
-<path d="M220.0,13.0 h410.5 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-410.5 z" fill="#338ced"><title>R3d (@R3disme) · Lines: 26,455</title></path>
-<text x="640.5" y="25.0" fill="#9198a1" text-anchor="start" font-size="11" font-weight="400">26,455</text>
+<path d="M220.0,13.0 h411.0 a4,4 0 0 1 4,4 v6.0 a4,4 0 0 1 -4,4 h-411.0 z" fill="#338ced"><title>R3d (@R3disme) · Lines: 26,489</title></path>
+<text x="641.0" y="25.0" fill="#9198a1" text-anchor="start" font-size="11" font-weight="400">26,489</text>
 <text x="210.0" y="51.0" fill="#e6edf3" text-anchor="end" font-size="12" font-weight="400">github-actions[bot]</text>
 <path d="M220.0,39.0 h0.2 a0.19583333333333333,0.19583333333333333 0 0 1 0.19583333333333333,0.19583333333333333 v13.6 a0.19583333333333333,0.19583333333333333 0 0 1 -0.19583333333333333,0.19583333333333333 h-0.2 z" fill="#338ced"><title>github-actions[bot] · Lines: 25</title></path>
 <text x="226.4" y="51.0" fill="#9198a1" text-anchor="start" font-size="11" font-weight="400">25</text>
