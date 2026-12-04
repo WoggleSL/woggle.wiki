@@ -28,4 +28,4 @@ Hvor konfigurasjonsmappen ligger, avhenger av systemet ditt:
 
 > [!TIP]
 > For Flatpak-brukere som vil bruke `$HOME`-stiene til konfigurasjon, se
-> [Flatpak tips](no-Flatpak-Tips#configuration-in-home-paths).
+> [Flatpak tips](no-Flatpak-Tips#konfigurasjon-i-home-stier).
