@@ -4,24 +4,24 @@ Den här sidan är en översättning och skapas automatiskt. Hjälp till att fö
 
 Jämfört med [Halloy 2026.10](https://github.com/squidowl/halloy/tree/2026.10). Siffrorna är rader som inte är tomma. Sidan uppdateras automatiskt vid varje push till `main`.
 
-Uppdaterad 2026-12-04 11:38 UTC, commit `851a610`.
+Uppdaterad 2026-12-04 23:15 UTC, commit `b07fa26`.
 
-**21,6 %** av raderna i Woggle är skrivna för Woggle · **26 604** rader tillagda och **8 331** borttagna jämfört med Halloy · **324** filer ändrade (151 nya) · **88** commits
+**21,6 %** av raderna i Woggle är skrivna för Woggle · **26 609** rader tillagda och **8 331** borttagna jämfört med Halloy · **324** filer ändrade (151 nya) · **89** commits
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/share-dark.svg?v=d0362fd9"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/share-light.svg?v=d0362fd9" alt="96 691 rader är Halloys ursprungliga kod, 26 604 är skrivna för Woggle" width="760"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/share-dark.svg?v=c0a26cc8"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/share-light.svg?v=c0a26cc8" alt="96 691 rader är Halloys ursprungliga kod, 26 609 är skrivna för Woggle" width="760"></picture>
 
 ## Halloy och Woggle per språk
 
 **Rust:** 96 265 rader i Halloy, 114 724 i Woggle (+19,2 %). De andra språken:
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/languages-dark.svg?v=edb054eb"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/languages-light.svg?v=edb054eb" alt="Rader per språk i Halloy och Woggle" width="760"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/languages-dark.svg?v=43c010dc"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/languages-light.svg?v=43c010dc" alt="Rader per språk i Halloy och Woggle" width="760"></picture>
 
 | | Halloy | Woggle | Ändring |
 |---|---:|---:|---:|
-| **Alla räknade rader** | 105 022 | 123 295 | +17,4 % |
+| **Alla räknade rader** | 105 022 | 123 300 | +17,4 % |
 | **Rust** | 96 265 | 114 724 | +19,2 % |
 | Markdown | 7 085 | 281 | -96,0 % |
-| Python | 0 | 2 519 | ny |
+| Python | 0 | 2 524 | ny |
 | SVG | 139 | 287 | +106,5 % |
 | Shell | 339 | 335 | -1,2 % |
 | TOML | 474 | 1 693 | +257,2 % |
@@ -32,17 +32,17 @@ Uppdaterad 2026-12-04 11:38 UTC, commit `851a610`.
 
 Vem som skrev raderna som finns i Woggle i dag (`git blame`). Rader som fortfarande är exakt som i Halloy räknas inte här: det är **96 691** rader från Halloys författare. *Tillagda* och *borttagna* räknar varje ändring i varje commit, även rader som ändrades igen senare.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/contributors-dark.svg?v=af97b2bc"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/contributors-light.svg?v=af97b2bc" alt="Rader i Woggle i dag per bidragsgivare" width="760"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/contributors-dark.svg?v=00b284cb"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/contributors-light.svg?v=00b284cb" alt="Rader i Woggle i dag per bidragsgivare" width="760"></picture>
 
 | Bidragsgivare | Rader i Woggle i dag | Commits | Tillagda | Borttagna |
 |---|---:|---:|---:|---:|
-| R3d (@R3disme) | 26 576 | 82 | 34 164 | 16 888 |
+| R3d (@R3disme) | 26 581 | 83 | 34 171 | 16 890 |
 | github-actions[bot] | 25 | 4 | 29 | 32 |
 | dependabot[bot] | 3 | 2 | 3 | 3 |
 
 ## Tillväxt
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/growth-dark.svg?v=c0bb978c"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/growth-light.svg?v=c0bb978c" alt="Rader tillagda och borttagna över tid" width="760"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/growth-dark.svg?v=0425297d"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/growth-light.svg?v=0425297d" alt="Rader tillagda och borttagna över tid" width="760"></picture>
 
 ## Största ändringarna
 
@@ -63,14 +63,14 @@ Vem som skrev raderna som finns i Woggle i dag (`git blame`). Rader som fortfara
 
 ## Mest ändrade delar av koden
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/areas-dark.svg?v=e2ce6425"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/areas-light.svg?v=e2ce6425" alt="Mest ändrade delar av koden" width="760"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/areas-dark.svg?v=dc124c1c"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/areas-light.svg?v=dc124c1c" alt="Mest ändrade delar av koden" width="760"></picture>
 
 | Del | Tillagda | Borttagna |
 |---|---:|---:|
 | `data/src (översta nivån)` | 6 676 | 111 |
 | `docs` | 34 | 5 993 |
 | `src/modal` | 5 104 | 8 |
-| `.github` | 2 411 | 691 |
+| `.github` | 2 416 | 691 |
 | `data/src/config` | 1 971 | 34 |
 | `flags` | 1 921 | 0 |
 | `tools` | 1 895 | 0 |
