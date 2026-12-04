@@ -4,21 +4,21 @@ Denne siden er en oversettelse og lages automatisk. Hjelp til å forbedre tekste
 
 Sammenlignet med [Halloy 2026.10](https://github.com/squidowl/halloy/tree/2026.10). Tallene er linjer som ikke er tomme. Siden oppdateres automatisk ved hver push til `main`.
 
-Oppdatert 2026-12-04 11:08 UTC, commit `5ef0bfa`.
+Oppdatert 2026-12-04 11:11 UTC, commit `13cd6ac`.
 
-**21,4 %** av linjene i Woggle er skrevet for Woggle · **26 476** linjer lagt til og **8 331** fjernet sammenlignet med Halloy · **324** filer endret (151 nye) · **84** commits
+**21,5 %** av linjene i Woggle er skrevet for Woggle · **26 481** linjer lagt til og **8 331** fjernet sammenlignet med Halloy · **324** filer endret (151 nye) · **85** commits
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/share-dark.svg?v=a98ce10a"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/share-light.svg?v=a98ce10a" alt="96 691 linjer er Halloys opprinnelige kode, 26 297 er skrevet for Woggle" width="760"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/share-dark.svg?v=4ff249ce"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/share-light.svg?v=4ff249ce" alt="96 691 linjer er Halloys opprinnelige kode, 26 481 er skrevet for Woggle" width="760"></picture>
 
 ## Halloy og Woggle etter språk
 
 **Rust:** 96 265 linjer i Halloy, 114 641 i Woggle (+19,1 %). De andre språkene:
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/languages-dark.svg?v=41fcde0e"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/languages-light.svg?v=41fcde0e" alt="Linjer per språk i Halloy og Woggle" width="760"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/languages-dark.svg?v=ef5727bb"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/languages-light.svg?v=ef5727bb" alt="Linjer per språk i Halloy og Woggle" width="760"></picture>
 
 | | Halloy | Woggle | Endring |
 |---|---:|---:|---:|
-| **Alle telte linjer** | 105 022 | 123 167 | +17,3 % |
+| **Alle telte linjer** | 105 022 | 123 172 | +17,3 % |
 | **Rust** | 96 265 | 114 641 | +19,1 % |
 | Markdown | 7 085 | 247 | -96,5 % |
 | Python | 0 | 2 519 | ny |
@@ -26,23 +26,23 @@ Oppdatert 2026-12-04 11:08 UTC, commit `5ef0bfa`.
 | Shell | 339 | 335 | -1,2 % |
 | TOML | 474 | 1 687 | +255,9 % |
 | Tekst (flagglister osv.) | 29 | 1 953 | +6 634,5 % |
-| YAML | 691 | 1 498 | +116,8 % |
+| YAML | 691 | 1 503 | +117,5 % |
 
 ## Bidragsytere
 
 Hvem som skrev linjene som er i Woggle i dag (`git blame`). Linjer som fortsatt er nøyaktig som i Halloy telles ikke her: det er **96 691** linjer fra Halloy-forfatterne. *Lagt til* og *fjernet* teller hver endring i hver commit, også linjer som ble endret igjen senere.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/contributors-dark.svg?v=358d7d70"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/contributors-light.svg?v=358d7d70" alt="Linjer i Woggle i dag per bidragsyter" width="760"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/contributors-dark.svg?v=7be5f052"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/contributors-light.svg?v=7be5f052" alt="Linjer i Woggle i dag per bidragsyter" width="760"></picture>
 
 | Bidragsyter | Linjer i Woggle i dag | Commits | Lagt til | Fjernet |
 |---|---:|---:|---:|---:|
-| R3d (@R3disme) | 26 269 | 78 | 33 714 | 16 778 |
+| R3d (@R3disme) | 26 453 | 79 | 34 011 | 16 881 |
 | github-actions[bot] | 25 | 4 | 29 | 32 |
 | dependabot[bot] | 3 | 2 | 3 | 3 |
 
 ## Vekst
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/growth-dark.svg?v=14255754"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/growth-light.svg?v=14255754" alt="Linjer lagt til og fjernet over tid" width="760"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/growth-dark.svg?v=33857156"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/growth-light.svg?v=33857156" alt="Linjer lagt til og fjernet over tid" width="760"></picture>
 
 ## Største endringer
 
@@ -63,14 +63,14 @@ Hvem som skrev linjene som er i Woggle i dag (`git blame`). Linjer som fortsatt 
 
 ## Mest endrede deler av koden
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/areas-dark.svg?v=7f70655d"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/areas-light.svg?v=7f70655d" alt="Mest endrede deler av koden" width="760"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/areas-dark.svg?v=fc512263"><img src="https://raw.githubusercontent.com/wiki/WoggleSL/woggle/images/stats/areas-light.svg?v=fc512263" alt="Mest endrede deler av koden" width="760"></picture>
 
 | Del | Lagt til | Fjernet |
 |---|---:|---:|
 | `data/src (øverste nivå)` | 6 676 | 111 |
 | `docs` | 34 | 5 993 |
 | `src/modal` | 5 104 | 8 |
-| `.github` | 2 406 | 691 |
+| `.github` | 2 411 | 691 |
 | `data/src/config` | 1 971 | 34 |
 | `flags` | 1 921 | 0 |
 | `tools` | 1 891 | 0 |
