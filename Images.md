@@ -3,7 +3,7 @@ Every picture in this wiki, where it is used and what keeps it current. This pag
 
 To use a picture on a page: `![Description](images/file.png)`. To add a new one, upload it in the page editor (drag it into the text box), or add a screenshot scene in `tools/wiki-scenes.toml` so it stays up to date.
 
-**57 pictures** · 20 retaken automatically · 21 not used
+**58 pictures** · 21 retaken automatically · 22 not used
 
 ## Screenshots and banners
 
@@ -13,6 +13,7 @@ To use a picture on a page: `![Description](images/file.png)`. To add a new one,
 | <img src="images/banner.png" width="260" alt="banner.png"> | `images/banner.png` | **Not used** | By hand |
 | <img src="images/channel-modes.png" width="260" alt="channel-modes.png"> | `images/channel-modes.png` | [Windows and Menus](Windows-and-Menus) + 3 translated | Retaken automatically (scene `channel:modes`) |
 | <img src="images/chat-logs.png" width="260" alt="chat-logs.png"> | `images/chat-logs.png` | [Features](Features), [Windows and Menus](Windows-and-Menus) + 6 translated | Retaken automatically (scene `chat-logs`) |
+| <img src="images/config-editor.png" width="260" alt="config-editor.png"> | `images/config-editor.png` | **Not used** | Retaken automatically (scene `config-editor`) |
 | <img src="images/flag-viewer-list.png" width="260" alt="flag-viewer-list.png"> | `images/flag-viewer-list.png` | **Not used** | Retaken automatically (scene `flag-viewer:list`) |
 | <img src="images/flag-viewer.png" width="260" alt="flag-viewer.png"> | `images/flag-viewer.png` | **Not used** | Retaken automatically (scene `flag-viewer`) |
 | <img src="images/flags.png" width="260" alt="flags.png"> | `images/flags.png` | [Features](Features), [Windows and Menus](Windows-and-Menus) + 6 translated | Retaken automatically (scene `channel:flags`) |
